@@ -1,0 +1,617 @@
+Product Name,Region,Ship Mode,Factory,Factory_sim,orders,lt,cost,cur_cost,gp,sales,cur_lt,cur_c,cur_gp,lt_red_pct,profit_chg_pct,score,Risk,Action
+Everlasting Gobstopper,Gulf,Standard Class,Secret Factory,Lot's O' Nuts,1,6.804,1.047,0.593,32.0,40.0,4.482,0.593,32.0,-51.798,-1.417,-31.646,High,Do not reassign; keep current factory
+Everlasting Gobstopper,Gulf,Standard Class,Secret Factory,Sugar Shack,1,6.205,0.912,0.593,32.0,40.0,4.482,0.593,32.0,-38.445,-0.996,-23.465,High,Do not reassign; keep current factory
+Everlasting Gobstopper,Gulf,Standard Class,Secret Factory,The Other Factory,1,3.144,0.375,0.593,32.0,40.0,4.482,0.593,32.0,29.863,0.681,18.19,Low,Reassign now
+Everlasting Gobstopper,Gulf,Standard Class,Secret Factory,Wicked Choccy's,1,1.858,0.15,0.593,32.0,40.0,4.482,0.593,32.0,58.546,1.386,35.682,Low,Reassign now
+Everlasting Gobstopper,Interior,Standard Class,Secret Factory,Lot's O' Nuts,1,3.532,0.327,0.374,24.0,30.0,3.876,0.374,24.0,8.872,0.196,5.401,Medium,Pilot on a share of orders and monitor
+Everlasting Gobstopper,Interior,Standard Class,Secret Factory,Sugar Shack,1,4.832,0.516,0.374,24.0,30.0,3.876,0.374,24.0,-24.669,-0.593,-15.039,High,Do not reassign; keep current factory
+Everlasting Gobstopper,Interior,Standard Class,Secret Factory,The Other Factory,1,3.192,0.264,0.374,24.0,30.0,3.876,0.374,24.0,17.636,0.458,10.765,Low,Reassign now
+Everlasting Gobstopper,Interior,Standard Class,Secret Factory,Wicked Choccy's,1,4.643,0.476,0.374,24.0,30.0,3.876,0.374,24.0,-19.801,-0.424,-12.05,High,Do not reassign; keep current factory
+Everlasting Gobstopper,Pacific,First Class,Secret Factory,Lot's O' Nuts,1,1.849,0.489,0.717,48.0,60.0,2.081,0.717,48.0,11.167,0.475,6.89,Low,Reassign now
+Everlasting Gobstopper,Pacific,First Class,Secret Factory,Sugar Shack,1,2.081,0.697,0.717,48.0,60.0,2.081,0.717,48.0,0.0,0.041,0.016,Medium,Pilot on a share of orders and monitor
+Everlasting Gobstopper,Pacific,First Class,Secret Factory,The Other Factory,1,2.23,0.798,0.717,48.0,60.0,2.081,0.717,48.0,-7.158,-0.169,-4.362,High,Do not reassign; keep current factory
+Everlasting Gobstopper,Pacific,First Class,Secret Factory,Wicked Choccy's,1,2.857,1.29,0.717,48.0,60.0,2.081,0.717,48.0,-37.263,-1.194,-22.835,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Atlantic,First Class,Sugar Shack,Lot's O' Nuts,1,3.748,1.233,0.63,9.0,15.0,2.412,0.63,9.0,-55.374,-6.702,-35.906,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Atlantic,First Class,Sugar Shack,Secret Factory,1,2.227,0.461,0.63,9.0,15.0,2.412,0.63,9.0,7.677,1.87,5.354,Medium,Pilot on a share of orders and monitor
+Fizzy Lifting Drinks,Atlantic,First Class,Sugar Shack,The Other Factory,1,2.487,0.56,0.63,9.0,15.0,2.412,0.63,9.0,-3.123,0.776,-1.563,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Atlantic,First Class,Sugar Shack,Wicked Choccy's,1,2.235,0.479,0.63,9.0,15.0,2.412,0.63,9.0,7.345,1.667,5.073,Medium,Pilot on a share of orders and monitor
+Fizzy Lifting Drinks,Atlantic,Standard Class,Sugar Shack,Lot's O' Nuts,1,7.936,1.442,0.765,11.25,18.75,4.915,0.765,11.25,-61.455,-6.024,-39.282,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Atlantic,Standard Class,Sugar Shack,Secret Factory,1,3.649,0.493,0.765,11.25,18.75,4.915,0.765,11.25,25.769,2.413,16.427,Low,Reassign now
+Fizzy Lifting Drinks,Atlantic,Standard Class,Sugar Shack,The Other Factory,1,3.855,0.573,0.765,11.25,18.75,4.915,0.765,11.25,21.569,1.699,13.621,Low,Reassign now
+Fizzy Lifting Drinks,Atlantic,Standard Class,Sugar Shack,Wicked Choccy's,1,3.512,0.472,0.765,11.25,18.75,4.915,0.765,11.25,28.552,2.598,18.171,Low,Reassign now
+Fizzy Lifting Drinks,Gulf,Standard Class,Sugar Shack,Lot's O' Nuts,1,7.206,1.047,0.912,9.0,15.0,6.607,0.912,9.0,-9.058,-1.497,-6.034,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Gulf,Standard Class,Sugar Shack,Secret Factory,1,4.846,0.593,0.912,9.0,15.0,6.607,0.912,9.0,26.648,3.54,17.405,Low,Reassign now
+Fizzy Lifting Drinks,Gulf,Standard Class,Sugar Shack,The Other Factory,1,3.502,0.375,0.912,9.0,15.0,6.607,0.912,9.0,46.993,5.963,30.581,Low,Reassign now
+Fizzy Lifting Drinks,Gulf,Standard Class,Sugar Shack,Wicked Choccy's,1,2.253,0.15,0.912,9.0,15.0,6.607,0.912,9.0,65.907,8.466,42.931,Low,Reassign now
+Fizzy Lifting Drinks,Interior,First Class,Sugar Shack,Lot's O' Nuts,1,2.816,0.399,0.196,4.5,7.5,2.052,0.196,4.5,-37.252,-4.511,-24.156,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Interior,First Class,Sugar Shack,Secret Factory,1,1.225,0.036,0.196,4.5,7.5,2.052,0.196,4.5,40.294,3.535,25.59,Low,Reassign now
+Fizzy Lifting Drinks,Interior,First Class,Sugar Shack,The Other Factory,1,1.524,0.101,0.196,4.5,7.5,2.052,0.196,4.5,25.733,2.103,16.281,Low,Reassign now
+Fizzy Lifting Drinks,Interior,First Class,Sugar Shack,Wicked Choccy's,1,2.182,0.211,0.196,4.5,7.5,2.052,0.196,4.5,-6.356,-0.338,-3.949,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Interior,Standard Class,Sugar Shack,Lot's O' Nuts,1,6.689,0.72,0.258,6.75,11.25,3.16,0.258,6.75,-111.656,-6.855,-62.742,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Interior,Standard Class,Sugar Shack,Secret Factory,1,2.36,0.146,0.258,6.75,11.25,3.16,0.258,6.75,25.324,1.655,15.857,Low,Reassign now
+Fizzy Lifting Drinks,Interior,Standard Class,Sugar Shack,The Other Factory,1,3.636,0.302,0.258,6.75,11.25,3.16,0.258,6.75,-15.055,-0.664,-9.299,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Interior,Standard Class,Sugar Shack,Wicked Choccy's,1,4.213,0.39,0.258,6.75,11.25,3.16,0.258,6.75,-33.307,-1.964,-20.77,High,Do not reassign; keep current factory
+Fizzy Lifting Drinks,Pacific,Standard Class,Sugar Shack,Lot's O' Nuts,1,1.654,0.044,0.554,6.75,11.25,5.455,0.554,6.75,69.677,7.566,44.833,Low,Reassign now
+Fizzy Lifting Drinks,Pacific,Standard Class,Sugar Shack,Secret Factory,1,5.455,0.556,0.554,6.75,11.25,5.455,0.554,6.75,0.0,-0.031,-0.012,Medium,Pilot on a share of orders and monitor
+Fizzy Lifting Drinks,Pacific,Standard Class,Sugar Shack,The Other Factory,1,5.455,0.549,0.554,6.75,11.25,5.455,0.554,6.75,0.0,0.079,0.032,Medium,Pilot on a share of orders and monitor
+Fizzy Lifting Drinks,Pacific,Standard Class,Sugar Shack,Wicked Choccy's,1,7.149,0.788,0.554,6.75,11.25,5.455,0.554,6.75,-31.073,-3.463,-20.029,High,Do not reassign; keep current factory
+Fun Dip,Atlantic,Standard Class,Sugar Shack,Lot's O' Nuts,1,8.066,1.233,0.63,2.4,6.0,4.652,0.63,2.4,-73.381,-25.133,-54.082,High,Do not reassign; keep current factory
+Fun Dip,Atlantic,Standard Class,Sugar Shack,Secret Factory,1,3.592,0.461,0.63,2.4,6.0,4.652,0.63,2.4,22.789,7.012,16.478,Low,Reassign now
+Fun Dip,Atlantic,Standard Class,Sugar Shack,The Other Factory,1,4.372,0.56,0.63,2.4,6.0,4.652,0.63,2.4,6.019,2.91,4.775,Medium,Pilot on a share of orders and monitor
+Fun Dip,Atlantic,Standard Class,Sugar Shack,Wicked Choccy's,1,3.738,0.479,0.63,2.4,6.0,4.652,0.63,2.4,19.65,6.251,14.29,Low,Reassign now
+Fun Dip,Gulf,Second Class,Sugar Shack,Lot's O' Nuts,1,3.908,0.216,0.146,0.6,1.5,2.513,0.146,0.6,-55.513,-11.791,-38.024,High,Do not reassign; keep current factory
+Fun Dip,Gulf,Second Class,Sugar Shack,Secret Factory,1,1.587,0.066,0.146,0.6,1.5,2.513,0.146,0.6,36.87,13.268,27.43,Low,Reassign now
+Fun Dip,Gulf,Second Class,Sugar Shack,The Other Factory,1,1.232,0.031,0.146,0.6,1.5,2.513,0.146,0.6,50.986,19.109,38.235,Low,Reassign now
+Fun Dip,Gulf,Second Class,Sugar Shack,Wicked Choccy's,1,1.517,0.06,0.146,0.6,1.5,2.513,0.146,0.6,39.628,14.288,29.492,Low,Reassign now
+Fun Dip,Interior,Second Class,Sugar Shack,Lot's O' Nuts,1,3.747,0.598,0.293,1.8,4.5,2.333,0.293,1.8,-60.594,-16.917,-43.123,High,Do not reassign; keep current factory
+Fun Dip,Interior,Second Class,Sugar Shack,Secret Factory,1,1.296,0.055,0.293,1.8,4.5,2.333,0.293,1.8,44.446,13.256,31.97,Low,Reassign now
+Fun Dip,Interior,Second Class,Sugar Shack,The Other Factory,1,1.676,0.151,0.293,1.8,4.5,2.333,0.293,1.8,28.197,7.886,20.073,Low,Reassign now
+Fun Dip,Interior,Second Class,Sugar Shack,Wicked Choccy's,1,2.482,0.316,0.293,1.8,4.5,2.333,0.293,1.8,-6.365,-1.268,-4.326,High,Do not reassign; keep current factory
+Hair Toffee,Atlantic,Standard Class,The Other Factory,Lot's O' Nuts,1,8.056,1.541,0.7,17.5,22.5,4.442,0.7,17.5,-81.365,-4.807,-50.742,High,Do not reassign; keep current factory
+Hair Toffee,Atlantic,Standard Class,The Other Factory,Secret Factory,1,3.661,0.577,0.7,17.5,22.5,4.442,0.7,17.5,17.566,0.703,10.821,Low,Reassign now
+Hair Toffee,Atlantic,Standard Class,The Other Factory,Sugar Shack,1,4.722,0.787,0.7,17.5,22.5,4.442,0.7,17.5,-6.304,-0.499,-3.982,High,Do not reassign; keep current factory
+Hair Toffee,Atlantic,Standard Class,The Other Factory,Wicked Choccy's,1,3.807,0.599,0.7,17.5,22.5,4.442,0.7,17.5,14.278,0.573,8.796,Low,Reassign now
+Hair Toffee,Gulf,Same Day,The Other Factory,Lot's O' Nuts,1,2.328,0.549,0.177,7.0,9.0,1.617,0.177,7.0,-43.981,-5.316,-28.515,High,Do not reassign; keep current factory
+Hair Toffee,Gulf,Same Day,The Other Factory,Secret Factory,1,1.798,0.215,0.177,7.0,9.0,1.617,0.177,7.0,-11.222,-0.547,-6.952,High,Do not reassign; keep current factory
+Hair Toffee,Gulf,Same Day,The Other Factory,Sugar Shack,1,2.157,0.361,0.177,7.0,9.0,1.617,0.177,7.0,-33.382,-2.633,-21.082,High,Do not reassign; keep current factory
+Hair Toffee,Gulf,Same Day,The Other Factory,Wicked Choccy's,1,1.294,0.078,0.177,7.0,9.0,1.617,0.177,7.0,19.951,1.418,12.538,Low,Reassign now
+Hair Toffee,Pacific,First Class,The Other Factory,Lot's O' Nuts,1,1.253,0.073,0.915,17.5,22.5,2.863,0.915,17.5,56.242,4.813,35.67,Low,Reassign now
+Hair Toffee,Pacific,First Class,The Other Factory,Secret Factory,1,2.863,0.927,0.915,17.5,22.5,2.863,0.915,17.5,0.0,-0.071,-0.028,Medium,Pilot on a share of orders and monitor
+Hair Toffee,Pacific,First Class,The Other Factory,Sugar Shack,1,2.863,0.924,0.915,17.5,22.5,2.863,0.915,17.5,0.0,-0.051,-0.02,Medium,Pilot on a share of orders and monitor
+Hair Toffee,Pacific,First Class,The Other Factory,Wicked Choccy's,1,3.255,1.314,0.915,17.5,22.5,2.863,0.915,17.5,-13.672,-2.277,-9.114,High,Do not reassign; keep current factory
+Hair Toffee,Pacific,Standard Class,The Other Factory,Lot's O' Nuts,1,2.855,0.393,1.222,17.5,22.5,6.524,1.222,17.5,56.239,4.74,35.639,Low,Reassign now
+Hair Toffee,Pacific,Standard Class,The Other Factory,Secret Factory,1,6.42,1.162,1.222,17.5,22.5,6.524,1.222,17.5,1.591,0.341,1.091,Medium,Pilot on a share of orders and monitor
+Hair Toffee,Pacific,Standard Class,The Other Factory,Sugar Shack,1,5.535,1.036,1.222,17.5,22.5,6.524,1.222,17.5,15.149,1.064,9.515,Low,Reassign now
+Hair Toffee,Pacific,Standard Class,The Other Factory,Wicked Choccy's,1,8.459,1.63,1.222,17.5,22.5,6.524,1.222,17.5,-29.67,-2.332,-18.735,High,Do not reassign; keep current factory
+Kazookles,Atlantic,First Class,The Other Factory,Lot's O' Nuts,5,3.417,6.985,2.838,6.0,78.0,2.113,2.838,6.0,-61.76,-69.104,-64.698,High,Do not reassign; keep current factory
+Kazookles,Atlantic,First Class,The Other Factory,Secret Factory,5,1.893,2.422,2.838,6.0,78.0,2.113,2.838,6.0,10.398,6.939,9.014,Low,Reassign now
+Kazookles,Atlantic,First Class,The Other Factory,Sugar Shack,5,2.372,3.696,2.838,6.0,78.0,2.113,2.838,6.0,-12.27,-14.294,-13.08,High,Do not reassign; keep current factory
+Kazookles,Atlantic,First Class,The Other Factory,Wicked Choccy's,5,1.915,2.395,2.838,6.0,78.0,2.113,2.838,6.0,9.343,7.39,8.562,Medium,Pilot on a share of orders and monitor
+Kazookles,Atlantic,Same Day,The Other Factory,Lot's O' Nuts,2,2.364,1.81,0.789,1.5,19.5,1.708,0.789,1.5,-38.435,-68.037,-50.276,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Same Day,The Other Factory,Secret Factory,2,1.529,0.658,0.789,1.5,19.5,1.708,0.789,1.5,10.463,8.706,9.76,Low,Reassign now
+Kazookles,Atlantic,Same Day,The Other Factory,Sugar Shack,2,1.792,0.935,0.789,1.5,19.5,1.708,0.789,1.5,-4.945,-9.753,-6.869,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Same Day,The Other Factory,Wicked Choccy's,2,1.52,0.668,0.789,1.5,19.5,1.708,0.789,1.5,11.003,8.043,9.819,Low,Reassign now
+Kazookles,Atlantic,Second Class,The Other Factory,Lot's O' Nuts,8,5.2,10.772,4.987,8.5,110.5,2.809,4.987,8.5,-85.121,-68.064,-78.298,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Second Class,The Other Factory,Secret Factory,8,2.559,4.248,4.987,8.5,110.5,2.809,4.987,8.5,8.912,8.697,8.826,Medium,Pilot on a share of orders and monitor
+Kazookles,Atlantic,Second Class,The Other Factory,Sugar Shack,8,3.241,5.715,4.987,8.5,110.5,2.809,4.987,8.5,-15.364,-8.562,-12.643,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Second Class,The Other Factory,Wicked Choccy's,8,2.517,4.178,4.987,8.5,110.5,2.809,4.987,8.5,10.403,9.519,10.049,Low,Reassign now
+Kazookles,Atlantic,Standard Class,The Other Factory,Lot's O' Nuts,22,7.882,26.139,11.405,21.25,276.25,4.084,11.405,21.25,-93.005,-69.333,-83.536,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Standard Class,The Other Factory,Secret Factory,22,3.592,9.963,11.405,21.25,276.25,4.084,11.405,21.25,12.056,6.786,9.948,Low,Reassign now
+Kazookles,Atlantic,Standard Class,The Other Factory,Sugar Shack,22,4.733,14.131,11.405,21.25,276.25,4.084,11.405,21.25,-15.892,-12.829,-14.667,High,Do not reassign; keep current factory
+Kazookles,Atlantic,Standard Class,The Other Factory,Wicked Choccy's,22,3.426,9.137,11.405,21.25,276.25,4.084,11.405,21.25,16.111,10.673,13.936,Low,Reassign now
+Kazookles,Gulf,First Class,The Other Factory,Lot's O' Nuts,4,3.101,3.329,1.078,3.25,42.25,1.668,1.078,3.25,-85.921,-69.251,-79.253,High,Do not reassign; keep current factory
+Kazookles,Gulf,First Class,The Other Factory,Secret Factory,4,1.984,1.564,1.078,3.25,42.25,1.668,1.078,3.25,-18.925,-14.933,-17.328,High,Do not reassign; keep current factory
+Kazookles,Gulf,First Class,The Other Factory,Sugar Shack,4,2.606,2.571,1.078,3.25,42.25,1.668,1.078,3.25,-56.2,-45.913,-52.085,High,Do not reassign; keep current factory
+Kazookles,Gulf,First Class,The Other Factory,Wicked Choccy's,4,1.364,0.615,1.078,3.25,42.25,1.668,1.078,3.25,18.203,14.247,16.62,Low,Reassign now
+Kazookles,Gulf,Same Day,The Other Factory,Lot's O' Nuts,2,2.185,2.245,0.61,2.25,29.25,1.26,0.61,2.25,-73.489,-72.686,-73.168,High,Do not reassign; keep current factory
+Kazookles,Gulf,Same Day,The Other Factory,Secret Factory,2,1.363,0.696,0.61,2.25,29.25,1.26,0.61,2.25,-8.184,-3.823,-6.44,High,Do not reassign; keep current factory
+Kazookles,Gulf,Same Day,The Other Factory,Sugar Shack,2,1.783,1.358,0.61,2.25,29.25,1.26,0.61,2.25,-41.544,-33.224,-38.216,High,Do not reassign; keep current factory
+Kazookles,Gulf,Same Day,The Other Factory,Wicked Choccy's,2,1.32,0.565,0.61,2.25,29.25,1.26,0.61,2.25,-4.802,1.995,-2.083,High,Do not reassign; keep current factory
+Kazookles,Gulf,Second Class,The Other Factory,Lot's O' Nuts,3,3.942,1.694,0.382,2.0,26.0,1.648,0.382,2.0,-139.188,-65.583,-86.233,High,Do not reassign; keep current factory
+Kazookles,Gulf,Second Class,The Other Factory,Secret Factory,3,2.253,0.738,0.382,2.0,26.0,1.648,0.382,2.0,-36.685,-17.802,-29.132,High,Do not reassign; keep current factory
+Kazookles,Gulf,Second Class,The Other Factory,Sugar Shack,3,3.211,1.343,0.382,2.0,26.0,1.648,0.382,2.0,-94.829,-48.059,-76.121,High,Do not reassign; keep current factory
+Kazookles,Gulf,Second Class,The Other Factory,Wicked Choccy's,3,1.772,0.504,0.382,2.0,26.0,1.648,0.382,2.0,-7.53,-6.113,-6.963,High,Do not reassign; keep current factory
+Kazookles,Gulf,Standard Class,The Other Factory,Lot's O' Nuts,9,6.369,11.563,2.863,12.0,156.0,2.346,2.863,12.0,-171.512,-72.502,-89.001,High,Do not reassign; keep current factory
+Kazookles,Gulf,Standard Class,The Other Factory,Secret Factory,9,3.243,4.685,2.863,12.0,156.0,2.346,2.863,12.0,-38.248,-15.185,-29.023,High,Do not reassign; keep current factory
+Kazookles,Gulf,Standard Class,The Other Factory,Sugar Shack,9,4.944,8.371,2.863,12.0,156.0,2.346,2.863,12.0,-110.764,-45.903,-78.361,High,Do not reassign; keep current factory
+Kazookles,Gulf,Standard Class,The Other Factory,Wicked Choccy's,9,2.048,2.197,2.863,12.0,156.0,2.346,2.863,12.0,12.697,5.547,9.837,Low,Reassign now
+Kazookles,Interior,First Class,The Other Factory,Lot's O' Nuts,2,1.941,0.763,0.617,1.75,22.75,1.803,0.617,1.75,-7.658,-8.39,-7.951,High,Do not reassign; keep current factory
+Kazookles,Interior,First Class,The Other Factory,Secret Factory,2,2.078,0.873,0.617,1.75,22.75,1.803,0.617,1.75,-15.232,-14.651,-15.0,High,Do not reassign; keep current factory
+Kazookles,Interior,First Class,The Other Factory,Sugar Shack,2,2.479,1.205,0.617,1.75,22.75,1.803,0.617,1.75,-37.521,-33.625,-35.962,High,Do not reassign; keep current factory
+Kazookles,Interior,First Class,The Other Factory,Wicked Choccy's,2,2.339,1.111,0.617,1.75,22.75,1.803,0.617,1.75,-29.713,-28.231,-29.12,High,Do not reassign; keep current factory
+Kazookles,Interior,Second Class,The Other Factory,Lot's O' Nuts,2,2.372,0.654,0.528,1.5,19.5,2.199,0.528,1.5,-7.851,-8.39,-8.066,High,Do not reassign; keep current factory
+Kazookles,Interior,Second Class,The Other Factory,Secret Factory,2,2.553,0.748,0.528,1.5,19.5,2.199,0.528,1.5,-16.101,-14.651,-15.521,High,Do not reassign; keep current factory
+Kazookles,Interior,Second Class,The Other Factory,Sugar Shack,2,3.037,1.033,0.528,1.5,19.5,2.199,0.528,1.5,-38.134,-33.625,-36.33,High,Do not reassign; keep current factory
+Kazookles,Interior,Second Class,The Other Factory,Wicked Choccy's,2,2.872,0.952,0.528,1.5,19.5,2.199,0.528,1.5,-30.591,-28.231,-29.647,High,Do not reassign; keep current factory
+Kazookles,Interior,Standard Class,The Other Factory,Lot's O' Nuts,7,4.009,3.631,2.009,6.5,84.5,2.795,2.009,6.5,-43.452,-24.946,-36.05,High,Do not reassign; keep current factory
+Kazookles,Interior,Standard Class,The Other Factory,Secret Factory,7,3.26,2.535,2.009,6.5,84.5,2.795,2.009,6.5,-16.626,-8.089,-13.211,High,Do not reassign; keep current factory
+Kazookles,Interior,Standard Class,The Other Factory,Sugar Shack,7,4.396,3.973,2.009,6.5,84.5,2.795,2.009,6.5,-57.284,-30.211,-46.455,High,Do not reassign; keep current factory
+Kazookles,Interior,Standard Class,The Other Factory,Wicked Choccy's,7,4.228,3.633,2.009,6.5,84.5,2.795,2.009,6.5,-51.279,-24.987,-40.762,High,Do not reassign; keep current factory
+Kazookles,Pacific,First Class,The Other Factory,Lot's O' Nuts,5,1.782,1.335,3.585,3.75,48.75,2.922,3.585,3.75,39.024,60.02,47.422,Low,Reassign now
+Kazookles,Pacific,First Class,The Other Factory,Secret Factory,5,2.866,3.326,3.585,3.75,48.75,2.922,3.585,3.75,1.938,6.909,3.927,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,First Class,The Other Factory,Sugar Shack,5,2.685,2.863,3.585,3.75,48.75,2.922,3.585,3.75,8.111,19.259,12.57,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,First Class,The Other Factory,Wicked Choccy's,5,3.674,4.81,3.585,3.75,48.75,2.922,3.585,3.75,-25.726,-32.652,-28.496,High,Do not reassign; keep current factory
+Kazookles,Pacific,Same Day,The Other Factory,Lot's O' Nuts,2,1.425,0.55,1.711,1.75,22.75,2.007,1.711,1.75,28.979,66.355,43.929,Low,Reassign now
+Kazookles,Pacific,Same Day,The Other Factory,Secret Factory,2,1.996,1.627,1.711,1.75,22.75,2.007,1.711,1.75,0.57,4.772,2.251,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,Same Day,The Other Factory,Sugar Shack,2,1.969,1.45,1.711,1.75,22.75,2.007,1.711,1.75,1.872,14.89,7.079,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,Same Day,The Other Factory,Wicked Choccy's,2,2.405,2.282,1.711,1.75,22.75,2.007,1.711,1.75,-19.831,-32.654,-24.96,High,Do not reassign; keep current factory
+Kazookles,Pacific,Second Class,The Other Factory,Lot's O' Nuts,8,2.066,2.321,6.641,7.5,97.5,4.038,6.641,7.5,48.831,57.598,52.338,Low,Reassign now
+Kazookles,Pacific,Second Class,The Other Factory,Secret Factory,8,3.913,6.258,6.641,7.5,97.5,4.038,6.641,7.5,3.119,5.112,3.916,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,Second Class,The Other Factory,Sugar Shack,8,3.472,5.596,6.641,7.5,97.5,4.038,6.641,7.5,14.019,13.94,13.988,Low,Reassign now
+Kazookles,Pacific,Second Class,The Other Factory,Wicked Choccy's,8,5.059,9.079,6.641,7.5,97.5,4.038,6.641,7.5,-25.28,-32.502,-28.169,High,Do not reassign; keep current factory
+Kazookles,Pacific,Standard Class,The Other Factory,Lot's O' Nuts,15,3.232,5.529,13.053,13.25,172.25,6.372,13.053,13.25,49.28,56.782,52.281,Low,Reassign now
+Kazookles,Pacific,Standard Class,The Other Factory,Secret Factory,15,6.055,11.992,13.053,13.25,172.25,6.372,13.053,13.25,4.976,8.005,6.188,Medium,Pilot on a share of orders and monitor
+Kazookles,Pacific,Standard Class,The Other Factory,Sugar Shack,15,5.162,10.158,13.053,13.25,172.25,6.372,13.053,13.25,18.998,21.849,20.139,Low,Reassign now
+Kazookles,Pacific,Standard Class,The Other Factory,Wicked Choccy's,15,8.272,17.336,13.053,13.25,172.25,6.372,13.053,13.25,-29.816,-32.324,-30.819,High,Do not reassign; keep current factory
+Laffy Taffy,Atlantic,First Class,Sugar Shack,Lot's O' Nuts,1,4.117,0.308,0.157,1.24,1.99,2.827,0.157,1.24,-45.618,-12.161,-32.236,High,Do not reassign; keep current factory
+Laffy Taffy,Atlantic,First Class,Sugar Shack,Secret Factory,1,2.475,0.115,0.157,1.24,1.99,2.827,0.157,1.24,12.447,3.393,8.825,Low,Reassign now
+Laffy Taffy,Atlantic,First Class,Sugar Shack,The Other Factory,1,2.736,0.14,0.157,1.24,1.99,2.827,0.157,1.24,3.233,1.408,2.503,Medium,Pilot on a share of orders and monitor
+Laffy Taffy,Atlantic,First Class,Sugar Shack,Wicked Choccy's,1,2.483,0.12,0.157,1.24,1.99,2.827,0.157,1.24,12.164,3.024,8.508,Low,Reassign now
+Laffy Taffy,Atlantic,Same Day,Sugar Shack,Lot's O' Nuts,1,2.764,0.996,0.506,4.96,7.96,2.211,0.506,4.96,-25.028,-9.876,-18.967,High,Do not reassign; keep current factory
+Laffy Taffy,Atlantic,Same Day,Sugar Shack,Secret Factory,1,1.937,0.245,0.506,4.96,7.96,2.211,0.506,4.96,12.37,5.263,9.527,Low,Reassign now
+Laffy Taffy,Atlantic,Same Day,Sugar Shack,The Other Factory,1,2.051,0.315,0.506,4.96,7.96,2.211,0.506,4.96,7.24,3.858,5.887,Medium,Pilot on a share of orders and monitor
+Laffy Taffy,Atlantic,Same Day,Sugar Shack,Wicked Choccy's,1,1.954,0.342,0.506,4.96,7.96,2.211,0.506,4.96,11.61,3.313,8.291,Low,Reassign now
+Laffy Taffy,Atlantic,Standard Class,Sugar Shack,Lot's O' Nuts,4,8.624,2.786,1.518,11.16,17.91,5.401,1.518,11.16,-59.668,-11.362,-40.345,High,Do not reassign; keep current factory
+Laffy Taffy,Atlantic,Standard Class,Sugar Shack,Secret Factory,4,4.198,1.073,1.518,11.16,17.91,5.401,1.518,11.16,22.278,3.984,14.96,Low,Reassign now
+Laffy Taffy,Atlantic,Standard Class,Sugar Shack,The Other Factory,4,4.646,1.218,1.518,11.16,17.91,5.401,1.518,11.16,13.978,2.683,9.46,Low,Reassign now
+Laffy Taffy,Atlantic,Standard Class,Sugar Shack,Wicked Choccy's,4,3.889,0.961,1.518,11.16,17.91,5.401,1.518,11.16,28.004,4.991,18.799,Low,Reassign now
+Laffy Taffy,Gulf,Standard Class,Sugar Shack,Lot's O' Nuts,2,7.229,2.878,2.508,13.64,21.89,6.631,2.508,13.64,-9.026,-2.717,-6.502,High,Do not reassign; keep current factory
+Laffy Taffy,Gulf,Standard Class,Sugar Shack,Secret Factory,2,4.908,1.632,2.508,13.64,21.89,6.631,2.508,13.64,25.986,6.423,18.161,Low,Reassign now
+Laffy Taffy,Gulf,Standard Class,Sugar Shack,The Other Factory,2,3.57,1.032,2.508,13.64,21.89,6.631,2.508,13.64,46.162,10.819,32.025,Low,Reassign now
+Laffy Taffy,Gulf,Standard Class,Sugar Shack,Wicked Choccy's,2,2.326,0.412,2.508,13.64,21.89,6.631,2.508,13.64,64.925,15.362,45.1,Low,Reassign now
+Laffy Taffy,Interior,First Class,Sugar Shack,Lot's O' Nuts,1,2.906,0.24,0.086,1.24,1.99,1.701,0.086,1.24,-70.856,-12.438,-47.489,High,Do not reassign; keep current factory
+Laffy Taffy,Interior,First Class,Sugar Shack,Secret Factory,1,1.185,0.049,0.086,1.24,1.99,1.701,0.086,1.24,30.332,3.004,19.401,Low,Reassign now
+Laffy Taffy,Interior,First Class,Sugar Shack,The Other Factory,1,1.83,0.101,0.086,1.24,1.99,1.701,0.086,1.24,-7.619,-1.205,-5.053,High,Do not reassign; keep current factory
+Laffy Taffy,Interior,First Class,Sugar Shack,Wicked Choccy's,1,2.101,0.13,0.086,1.24,1.99,1.701,0.086,1.24,-23.506,-3.563,-15.529,High,Do not reassign; keep current factory
+Laffy Taffy,Pacific,Standard Class,Sugar Shack,Lot's O' Nuts,1,4.408,0.164,0.167,1.24,1.99,4.493,0.167,1.24,1.88,0.282,1.241,Medium,Pilot on a share of orders and monitor
+Laffy Taffy,Pacific,Standard Class,Sugar Shack,Secret Factory,1,5.839,0.226,0.167,1.24,1.99,4.493,0.167,1.24,-29.956,-4.75,-19.874,High,Do not reassign; keep current factory
+Laffy Taffy,Pacific,Standard Class,Sugar Shack,The Other Factory,1,6.646,0.265,0.167,1.24,1.99,4.493,0.167,1.24,-47.932,-7.856,-31.901,High,Do not reassign; keep current factory
+Laffy Taffy,Pacific,Standard Class,Sugar Shack,Wicked Choccy's,1,8.512,0.343,0.167,1.24,1.99,4.493,0.167,1.24,-89.458,-14.215,-59.361,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,First Class,Secret Factory,Lot's O' Nuts,9,3.395,9.808,3.15,350.0,700.0,1.896,3.15,350.0,-79.046,-1.902,-48.188,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,First Class,Secret Factory,Sugar Shack,9,2.335,5.03,3.15,350.0,700.0,1.896,3.15,350.0,-23.108,-0.537,-14.08,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,First Class,Secret Factory,The Other Factory,9,2.145,3.865,3.15,350.0,700.0,1.896,3.15,350.0,-13.115,-0.204,-7.951,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,First Class,Secret Factory,Wicked Choccy's,9,1.947,3.579,3.15,350.0,700.0,1.896,3.15,350.0,-2.65,-0.123,-1.639,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Same Day,Secret Factory,Lot's O' Nuts,2,2.273,2.098,0.757,70.0,140.0,1.384,0.757,70.0,-64.258,-1.916,-39.321,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Same Day,Secret Factory,Sugar Shack,2,1.647,1.088,0.757,70.0,140.0,1.384,0.757,70.0,-19.018,-0.473,-11.6,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Same Day,Secret Factory,The Other Factory,2,1.562,0.904,0.757,70.0,140.0,1.384,0.757,70.0,-12.914,-0.21,-7.832,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Same Day,Secret Factory,Wicked Choccy's,2,1.384,0.763,0.757,70.0,140.0,1.384,0.757,70.0,-0.012,-0.008,-0.011,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Second Class,Secret Factory,Lot's O' Nuts,4,5.166,2.484,0.95,80.0,160.0,2.532,0.95,80.0,-104.022,-1.917,-60.767,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Second Class,Secret Factory,Sugar Shack,4,3.09,1.315,0.95,80.0,160.0,2.532,0.95,80.0,-22.01,-0.456,-13.389,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Second Class,Secret Factory,The Other Factory,4,2.752,1.114,0.95,80.0,160.0,2.532,0.95,80.0,-8.696,-0.205,-5.299,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Second Class,Secret Factory,Wicked Choccy's,4,2.466,0.92,0.95,80.0,160.0,2.532,0.95,80.0,2.631,0.037,1.594,Medium,Pilot on a share of orders and monitor
+Lickable Wallpaper,Atlantic,Standard Class,Secret Factory,Lot's O' Nuts,19,7.637,22.398,7.965,760.0,1520.0,3.411,7.965,760.0,-123.917,-1.899,-60.76,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Standard Class,Secret Factory,Sugar Shack,19,4.485,11.63,7.965,760.0,1520.0,3.411,7.965,760.0,-31.495,-0.482,-19.09,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Standard Class,Secret Factory,The Other Factory,19,3.983,9.571,7.965,760.0,1520.0,3.411,7.965,760.0,-16.774,-0.211,-10.149,High,Do not reassign; keep current factory
+Lickable Wallpaper,Atlantic,Standard Class,Secret Factory,Wicked Choccy's,19,3.597,8.501,7.965,760.0,1520.0,3.411,7.965,760.0,-5.457,-0.07,-3.303,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,First Class,Secret Factory,Lot's O' Nuts,1,3.159,1.115,0.406,40.0,80.0,1.781,0.406,40.0,-77.401,-1.774,-47.15,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,First Class,Secret Factory,Sugar Shack,1,2.338,0.678,0.406,40.0,80.0,1.781,0.406,40.0,-31.263,-0.68,-19.03,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,First Class,Secret Factory,The Other Factory,1,1.664,0.382,0.406,40.0,80.0,1.781,0.406,40.0,6.566,0.06,3.964,Medium,Pilot on a share of orders and monitor
+Lickable Wallpaper,Gulf,First Class,Secret Factory,Wicked Choccy's,1,1.208,0.235,0.406,40.0,80.0,1.781,0.406,40.0,32.182,0.426,19.48,Low,Reassign now
+Lickable Wallpaper,Gulf,Second Class,Secret Factory,Lot's O' Nuts,3,3.971,1.954,0.773,90.0,180.0,1.979,0.773,90.0,-100.631,-1.313,-60.525,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,Second Class,Secret Factory,Sugar Shack,3,2.918,1.483,0.773,90.0,180.0,1.979,0.773,90.0,-47.408,-0.789,-28.76,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,Second Class,Secret Factory,The Other Factory,3,1.497,0.343,0.773,90.0,180.0,1.979,0.773,90.0,24.39,0.478,14.825,Low,Reassign now
+Lickable Wallpaper,Gulf,Second Class,Secret Factory,Wicked Choccy's,3,1.668,0.482,0.773,90.0,180.0,1.979,0.773,90.0,15.737,0.324,9.572,Low,Reassign now
+Lickable Wallpaper,Gulf,Standard Class,Secret Factory,Lot's O' Nuts,6,5.775,5.347,2.304,240.0,480.0,2.939,2.304,240.0,-96.521,-1.268,-58.419,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,Standard Class,Secret Factory,Sugar Shack,6,4.804,4.166,2.304,240.0,480.0,2.939,2.304,240.0,-63.461,-0.776,-38.387,High,Do not reassign; keep current factory
+Lickable Wallpaper,Gulf,Standard Class,Secret Factory,The Other Factory,6,1.849,1.14,2.304,240.0,480.0,2.939,2.304,240.0,37.077,0.485,22.44,Low,Reassign now
+Lickable Wallpaper,Gulf,Standard Class,Secret Factory,Wicked Choccy's,6,2.076,1.037,2.304,240.0,480.0,2.939,2.304,240.0,29.367,0.528,17.831,Low,Reassign now
+Lickable Wallpaper,Interior,First Class,Secret Factory,Lot's O' Nuts,1,2.977,1.793,0.164,90.0,180.0,1.223,0.164,90.0,-143.361,-1.81,-60.724,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,First Class,Secret Factory,Sugar Shack,1,2.137,0.88,0.164,90.0,180.0,1.223,0.164,90.0,-74.713,-0.795,-45.146,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,First Class,Secret Factory,The Other Factory,1,1.629,0.454,0.164,90.0,180.0,1.223,0.164,90.0,-33.173,-0.322,-20.033,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,First Class,Secret Factory,Wicked Choccy's,1,2.268,0.948,0.164,90.0,180.0,1.223,0.164,90.0,-85.374,-0.871,-51.573,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Same Day,Secret Factory,Lot's O' Nuts,1,1.914,0.797,0.073,40.0,80.0,0.978,0.073,40.0,-95.623,-1.81,-58.098,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Same Day,Secret Factory,Sugar Shack,1,1.328,0.391,0.073,40.0,80.0,0.978,0.073,40.0,-35.761,-0.795,-21.775,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Same Day,Secret Factory,The Other Factory,1,1.027,0.202,0.073,40.0,80.0,0.978,0.073,40.0,-4.984,-0.322,-3.119,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Same Day,Secret Factory,Wicked Choccy's,1,1.459,0.422,0.073,40.0,80.0,0.978,0.073,40.0,-49.093,-0.871,-29.804,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Second Class,Secret Factory,Lot's O' Nuts,4,3.355,3.015,1.146,180.0,360.0,1.608,1.146,180.0,-108.633,-1.038,-60.415,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Second Class,Secret Factory,Sugar Shack,4,2.26,2.078,1.146,180.0,360.0,1.608,1.146,180.0,-40.571,-0.518,-24.55,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Second Class,Secret Factory,The Other Factory,4,1.897,1.406,1.146,180.0,360.0,1.608,1.146,180.0,-17.97,-0.144,-10.84,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Second Class,Secret Factory,Wicked Choccy's,4,2.609,2.475,1.146,180.0,360.0,1.608,1.146,180.0,-62.226,-0.738,-37.631,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Standard Class,Secret Factory,Lot's O' Nuts,7,5.045,3.505,1.028,190.0,380.0,2.239,1.028,190.0,-125.338,-1.304,-60.521,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Standard Class,Secret Factory,Sugar Shack,7,3.481,2.032,1.028,190.0,380.0,2.239,1.028,190.0,-55.472,-0.528,-33.494,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Standard Class,Secret Factory,The Other Factory,7,2.727,1.485,1.028,190.0,380.0,2.239,1.028,190.0,-21.831,-0.241,-13.195,High,Do not reassign; keep current factory
+Lickable Wallpaper,Interior,Standard Class,Secret Factory,Wicked Choccy's,7,3.943,2.507,1.028,190.0,380.0,2.239,1.028,190.0,-76.117,-0.778,-45.982,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,First Class,Secret Factory,Lot's O' Nuts,8,1.668,1.912,6.179,310.0,620.0,2.693,6.179,310.0,38.082,1.376,23.4,Low,Reassign now
+Lickable Wallpaper,Pacific,First Class,Secret Factory,Sugar Shack,8,2.554,5.658,6.179,310.0,620.0,2.693,6.179,310.0,5.171,0.168,3.17,Medium,Pilot on a share of orders and monitor
+Lickable Wallpaper,Pacific,First Class,Secret Factory,The Other Factory,8,2.787,6.468,6.179,310.0,620.0,2.693,6.179,310.0,-3.48,-0.093,-2.125,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,First Class,Secret Factory,Wicked Choccy's,8,3.467,8.963,6.179,310.0,620.0,2.693,6.179,310.0,-28.726,-0.898,-17.595,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Same Day,Secret Factory,Lot's O' Nuts,1,1.342,0.157,0.465,20.0,40.0,2.009,0.465,20.0,33.178,1.54,20.522,Low,Reassign now
+Lickable Wallpaper,Pacific,Same Day,Secret Factory,Sugar Shack,1,1.928,0.414,0.465,20.0,40.0,2.009,0.465,20.0,3.991,0.253,2.496,Medium,Pilot on a share of orders and monitor
+Lickable Wallpaper,Pacific,Same Day,Secret Factory,The Other Factory,1,2.02,0.489,0.465,20.0,40.0,2.009,0.465,20.0,-0.57,-0.119,-0.39,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Same Day,Secret Factory,Wicked Choccy's,1,2.418,0.652,0.465,20.0,40.0,2.009,0.465,20.0,-20.385,-0.936,-12.605,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Second Class,Secret Factory,Lot's O' Nuts,6,2.285,2.994,6.914,300.0,600.0,4.143,6.914,300.0,44.841,1.307,27.427,Low,Reassign now
+Lickable Wallpaper,Pacific,Second Class,Secret Factory,Sugar Shack,6,3.472,5.894,6.914,300.0,600.0,4.143,6.914,300.0,16.207,0.34,9.86,Low,Reassign now
+Lickable Wallpaper,Pacific,Second Class,Secret Factory,The Other Factory,6,4.366,7.479,6.914,300.0,600.0,4.143,6.914,300.0,-5.372,-0.188,-3.299,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Second Class,Secret Factory,Wicked Choccy's,6,5.321,9.916,6.914,300.0,600.0,4.143,6.914,300.0,-28.44,-1.001,-17.464,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Standard Class,Secret Factory,Lot's O' Nuts,18,3.266,6.805,15.341,730.0,1460.0,5.778,15.341,730.0,43.479,1.169,26.555,Low,Reassign now
+Lickable Wallpaper,Pacific,Standard Class,Secret Factory,Sugar Shack,18,4.966,13.174,15.341,730.0,1460.0,5.778,15.341,730.0,14.057,0.297,8.553,Low,Reassign now
+Lickable Wallpaper,Pacific,Standard Class,Secret Factory,The Other Factory,18,6.203,16.653,15.341,730.0,1460.0,5.778,15.341,730.0,-7.348,-0.18,-4.481,High,Do not reassign; keep current factory
+Lickable Wallpaper,Pacific,Standard Class,Secret Factory,Wicked Choccy's,18,7.952,22.434,15.341,730.0,1460.0,5.778,15.341,730.0,-37.628,-0.972,-22.966,High,Do not reassign; keep current factory
+Nerds,Atlantic,Standard Class,Sugar Shack,Lot's O' Nuts,4,7.627,3.062,1.569,7.0,15.0,4.288,1.569,7.0,-77.893,-21.325,-55.266,High,Do not reassign; keep current factory
+Nerds,Atlantic,Standard Class,Sugar Shack,Secret Factory,4,3.283,1.136,1.569,7.0,15.0,4.288,1.569,7.0,23.419,6.185,16.526,Low,Reassign now
+Nerds,Atlantic,Standard Class,Sugar Shack,The Other Factory,4,3.925,1.374,1.569,7.0,15.0,4.288,1.569,7.0,8.457,2.791,6.191,Medium,Pilot on a share of orders and monitor
+Nerds,Atlantic,Standard Class,Sugar Shack,Wicked Choccy's,4,3.361,1.173,1.569,7.0,15.0,4.288,1.569,7.0,21.616,5.657,15.232,Low,Reassign now
+SweeTARTS,Atlantic,Second Class,Sugar Shack,Lot's O' Nuts,1,5.224,1.541,0.787,3.5,7.5,2.98,0.787,3.5,-75.314,-21.543,-53.805,High,Do not reassign; keep current factory
+SweeTARTS,Atlantic,Second Class,Sugar Shack,Secret Factory,1,2.567,0.577,0.787,3.5,7.5,2.98,0.787,3.5,13.866,6.01,10.724,Low,Reassign now
+SweeTARTS,Atlantic,Second Class,Sugar Shack,The Other Factory,1,2.842,0.7,0.787,3.5,7.5,2.98,0.787,3.5,4.614,2.494,3.766,Medium,Pilot on a share of orders and monitor
+SweeTARTS,Atlantic,Second Class,Sugar Shack,Wicked Choccy's,1,2.59,0.599,0.787,3.5,7.5,2.98,0.787,3.5,13.087,5.358,9.995,Low,Reassign now
+SweeTARTS,Atlantic,Standard Class,Sugar Shack,Lot's O' Nuts,4,7.807,5.521,2.937,13.3,28.5,4.733,2.937,13.3,-64.952,-19.426,-46.742,High,Do not reassign; keep current factory
+SweeTARTS,Atlantic,Standard Class,Sugar Shack,Secret Factory,4,3.565,1.92,2.937,13.3,28.5,4.733,2.937,13.3,24.67,7.646,17.861,Low,Reassign now
+SweeTARTS,Atlantic,Standard Class,Sugar Shack,The Other Factory,4,3.969,2.253,2.937,13.3,28.5,4.733,2.937,13.3,16.152,5.146,11.75,Low,Reassign now
+SweeTARTS,Atlantic,Standard Class,Sugar Shack,Wicked Choccy's,4,3.361,1.951,2.937,13.3,28.5,4.733,2.937,13.3,28.986,7.419,20.36,Low,Reassign now
+SweeTARTS,Interior,Second Class,Sugar Shack,Lot's O' Nuts,1,2.487,0.218,0.344,1.4,3.0,3.186,0.344,1.4,21.94,9.012,16.769,Low,Reassign now
+SweeTARTS,Interior,Second Class,Sugar Shack,Secret Factory,1,2.661,0.249,0.344,1.4,3.0,3.186,0.344,1.4,16.468,6.776,12.591,Low,Reassign now
+SweeTARTS,Interior,Second Class,Sugar Shack,The Other Factory,1,2.223,0.176,0.344,1.4,3.0,3.186,0.344,1.4,30.244,12.009,22.95,Low,Reassign now
+SweeTARTS,Interior,Second Class,Sugar Shack,Wicked Choccy's,1,3.02,0.317,0.344,1.4,3.0,3.186,0.344,1.4,5.206,1.926,3.894,Medium,Pilot on a share of orders and monitor
+SweeTARTS,Interior,Standard Class,Sugar Shack,Lot's O' Nuts,3,4.539,1.593,1.635,7.7,16.5,4.205,1.635,7.7,-7.931,0.546,-4.541,High,Do not reassign; keep current factory
+SweeTARTS,Interior,Standard Class,Sugar Shack,Secret Factory,3,3.287,1.143,1.635,7.7,16.5,4.205,1.635,7.7,21.839,6.379,15.655,Low,Reassign now
+SweeTARTS,Interior,Standard Class,Sugar Shack,The Other Factory,3,3.267,1.007,1.635,7.7,16.5,4.205,1.635,7.7,22.316,8.151,16.65,Low,Reassign now
+SweeTARTS,Interior,Standard Class,Sugar Shack,Wicked Choccy's,3,4.442,1.659,1.635,7.7,16.5,4.205,1.635,7.7,-5.639,-0.321,-3.512,High,Do not reassign; keep current factory
+SweeTARTS,Pacific,Second Class,Sugar Shack,Lot's O' Nuts,1,2.154,0.314,0.829,2.8,6.0,3.747,0.829,2.8,42.518,18.38,32.863,Low,Reassign now
+SweeTARTS,Pacific,Second Class,Sugar Shack,Secret Factory,1,4.296,0.93,0.829,2.8,6.0,3.747,0.829,2.8,-14.634,-3.613,-10.226,High,Do not reassign; keep current factory
+SweeTARTS,Pacific,Second Class,Sugar Shack,The Other Factory,1,4.41,0.978,0.829,2.8,6.0,3.747,0.829,2.8,-17.67,-5.318,-12.729,High,Do not reassign; keep current factory
+SweeTARTS,Pacific,Second Class,Sugar Shack,Wicked Choccy's,1,5.361,1.304,0.829,2.8,6.0,3.747,0.829,2.8,-43.055,-16.98,-32.625,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Atlantic,First Class,Lot's O' Nuts,Secret Factory,106,1.932,37.63,104.14,840.0,1260.0,3.456,104.14,840.0,44.094,7.918,29.624,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,First Class,Lot's O' Nuts,Sugar Shack,106,2.391,55.659,104.14,840.0,1260.0,3.456,104.14,840.0,30.796,5.771,20.786,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,First Class,Lot's O' Nuts,The Other Factory,106,2.135,43.767,104.14,840.0,1260.0,3.456,104.14,840.0,38.229,7.187,25.812,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,First Class,Lot's O' Nuts,Wicked Choccy's,106,1.932,36.73,104.14,840.0,1260.0,3.456,104.14,840.0,44.101,8.025,29.671,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,Lot's O' Nuts,Secret Factory,22,1.467,7.502,21.806,180.0,270.0,2.237,21.806,180.0,34.409,7.947,23.824,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,Lot's O' Nuts,Sugar Shack,22,1.674,11.277,21.806,180.0,270.0,2.237,21.806,180.0,25.171,5.85,17.443,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,Lot's O' Nuts,The Other Factory,22,1.618,9.04,21.806,180.0,270.0,2.237,21.806,180.0,27.679,7.092,19.444,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Same Day,Lot's O' Nuts,Wicked Choccy's,22,1.453,7.941,21.806,180.0,270.0,2.237,21.806,180.0,35.042,7.703,24.106,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,Lot's O' Nuts,Secret Factory,91,2.39,35.502,99.185,804.0,1206.0,4.996,99.185,804.0,52.167,7.921,34.469,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,Lot's O' Nuts,Sugar Shack,91,2.962,51.792,99.185,804.0,1206.0,4.996,99.185,804.0,40.712,5.895,26.785,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,Lot's O' Nuts,The Other Factory,91,2.65,42.247,99.185,804.0,1206.0,4.996,99.185,804.0,46.953,7.082,31.005,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Second Class,Lot's O' Nuts,Wicked Choccy's,91,2.452,36.522,99.185,804.0,1206.0,4.996,99.185,804.0,50.923,7.794,33.671,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,Lot's O' Nuts,Secret Factory,320,3.449,124.718,342.01,2745.6,4118.4,7.721,342.01,2745.6,55.326,7.914,36.361,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,Lot's O' Nuts,Sugar Shack,320,4.534,178.006,342.01,2745.6,4118.4,7.721,342.01,2745.6,41.279,5.973,27.157,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,Lot's O' Nuts,The Other Factory,320,3.98,148.495,342.01,2745.6,4118.4,7.721,342.01,2745.6,48.454,7.048,31.892,Low,Reassign now
+Wonka Bar - Fudge Mallows,Atlantic,Standard Class,Lot's O' Nuts,Wicked Choccy's,320,3.518,127.633,342.01,2745.6,4118.4,7.721,342.01,2745.6,54.442,7.808,35.788,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,First Class,Lot's O' Nuts,Secret Factory,39,2.005,14.743,35.609,336.0,504.0,3.152,35.609,336.0,36.375,6.21,24.309,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,First Class,Lot's O' Nuts,Sugar Shack,39,2.603,25.194,35.609,336.0,504.0,3.152,35.609,336.0,17.412,3.1,11.687,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,First Class,Lot's O' Nuts,The Other Factory,39,1.686,10.602,35.609,336.0,504.0,3.152,35.609,336.0,46.506,7.442,30.881,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,First Class,Lot's O' Nuts,Wicked Choccy's,39,1.355,7.009,35.609,336.0,504.0,3.152,35.609,336.0,57.023,8.512,37.619,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Same Day,Lot's O' Nuts,Secret Factory,21,1.56,9.26,19.77,189.6,284.4,2.037,19.77,189.6,23.44,5.543,16.281,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Same Day,Lot's O' Nuts,Sugar Shack,21,1.954,15.424,19.77,189.6,284.4,2.037,19.77,189.6,4.108,2.293,3.382,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Fudge Mallows,Gulf,Same Day,Lot's O' Nuts,The Other Factory,21,1.3,5.944,19.77,189.6,284.4,2.037,19.77,189.6,36.169,7.292,24.619,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Same Day,Lot's O' Nuts,Wicked Choccy's,21,1.178,3.063,19.77,189.6,284.4,2.037,19.77,189.6,42.202,8.812,28.846,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Second Class,Lot's O' Nuts,Secret Factory,57,2.275,20.011,48.082,472.8,709.2,4.34,48.082,472.8,47.572,5.937,30.918,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Second Class,Lot's O' Nuts,Sugar Shack,57,3.31,35.149,48.082,472.8,709.2,4.34,48.082,472.8,23.733,2.735,15.334,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Second Class,Lot's O' Nuts,The Other Factory,57,1.859,13.259,48.082,472.8,709.2,4.34,48.082,472.8,57.169,7.365,37.247,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Second Class,Lot's O' Nuts,Wicked Choccy's,57,1.729,9.891,48.082,472.8,709.2,4.34,48.082,472.8,60.148,8.078,39.32,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,Lot's O' Nuts,Secret Factory,169,3.355,63.032,146.906,1452.0,2178.0,6.41,146.906,1452.0,47.663,5.776,30.909,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,Lot's O' Nuts,Sugar Shack,169,5.071,108.877,146.906,1452.0,2178.0,6.41,146.906,1452.0,20.882,2.619,13.577,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,Lot's O' Nuts,The Other Factory,169,2.529,41.045,146.906,1452.0,2178.0,6.41,146.906,1452.0,60.545,7.291,39.243,Low,Reassign now
+Wonka Bar - Fudge Mallows,Gulf,Standard Class,Lot's O' Nuts,Wicked Choccy's,169,2.155,31.529,146.906,1452.0,2178.0,6.41,146.906,1452.0,66.382,7.946,43.008,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,First Class,Lot's O' Nuts,Secret Factory,54,1.754,18.859,29.766,487.2,730.8,2.285,29.766,487.2,23.24,2.239,14.839,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,First Class,Lot's O' Nuts,Sugar Shack,54,2.185,28.765,29.766,487.2,730.8,2.285,29.766,487.2,4.37,0.205,2.704,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Fudge Mallows,Interior,First Class,Lot's O' Nuts,The Other Factory,54,1.707,17.018,29.766,487.2,730.8,2.285,29.766,487.2,25.276,2.617,16.213,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,First Class,Lot's O' Nuts,Wicked Choccy's,54,2.249,29.673,29.766,487.2,730.8,2.285,29.766,487.2,1.539,0.019,0.931,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Fudge Mallows,Interior,Same Day,Lot's O' Nuts,Secret Factory,23,1.324,4.853,11.019,163.2,244.8,1.717,11.019,163.2,22.892,3.778,15.246,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Same Day,Lot's O' Nuts,Sugar Shack,23,1.484,8.292,11.019,163.2,244.8,1.717,11.019,163.2,13.557,1.671,8.803,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Same Day,Lot's O' Nuts,The Other Factory,23,1.316,5.23,11.019,163.2,244.8,1.717,11.019,163.2,23.351,3.548,15.429,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Same Day,Lot's O' Nuts,Wicked Choccy's,23,1.635,9.333,11.019,163.2,244.8,1.717,11.019,163.2,4.748,1.033,3.262,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Fudge Mallows,Interior,Second Class,Lot's O' Nuts,Secret Factory,74,1.864,18.643,50.534,700.8,1051.2,3.248,50.534,700.8,42.601,4.551,27.381,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Second Class,Lot's O' Nuts,Sugar Shack,74,2.507,35.153,50.534,700.8,1051.2,3.248,50.534,700.8,22.806,2.195,14.562,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Second Class,Lot's O' Nuts,The Other Factory,74,1.97,21.541,50.534,700.8,1051.2,3.248,50.534,700.8,39.351,4.137,25.266,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Second Class,Lot's O' Nuts,Wicked Choccy's,74,2.643,38.083,50.534,700.8,1051.2,3.248,50.534,700.8,18.606,1.777,11.874,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Standard Class,Lot's O' Nuts,Secret Factory,255,2.698,75.834,160.017,2368.8,3553.2,4.619,160.017,2368.8,41.581,3.554,26.37,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Standard Class,Lot's O' Nuts,Sugar Shack,255,3.715,122.12,160.017,2368.8,3553.2,4.619,160.017,2368.8,19.57,1.6,12.382,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Standard Class,Lot's O' Nuts,The Other Factory,255,2.875,81.511,160.017,2368.8,3553.2,4.619,160.017,2368.8,37.751,3.314,23.976,Low,Reassign now
+Wonka Bar - Fudge Mallows,Interior,Standard Class,Lot's O' Nuts,Wicked Choccy's,255,4.17,139.501,160.017,2368.8,3553.2,4.619,160.017,2368.8,9.727,0.866,6.182,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Fudge Mallows,Pacific,First Class,Lot's O' Nuts,Secret Factory,72,2.846,54.706,21.959,595.2,892.8,1.822,21.959,595.2,-56.145,-5.502,-35.888,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,First Class,Lot's O' Nuts,Sugar Shack,72,2.652,47.854,21.959,595.2,892.8,1.822,21.959,595.2,-45.506,-4.351,-29.044,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,First Class,Lot's O' Nuts,The Other Factory,72,2.924,58.541,21.959,595.2,892.8,1.822,21.959,595.2,-60.456,-6.146,-38.732,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,First Class,Lot's O' Nuts,Wicked Choccy's,72,3.658,78.693,21.959,595.2,892.8,1.822,21.959,595.2,-100.749,-9.532,-63.813,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Same Day,Lot's O' Nuts,Secret Factory,30,1.973,25.243,9.316,271.2,406.8,1.412,9.316,271.2,-39.703,-5.872,-26.171,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Same Day,Lot's O' Nuts,Sugar Shack,30,1.897,22.175,9.316,271.2,406.8,1.412,9.316,271.2,-34.341,-4.741,-22.501,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Same Day,Lot's O' Nuts,The Other Factory,30,1.98,26.854,9.316,271.2,406.8,1.412,9.316,271.2,-40.243,-6.467,-26.733,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Same Day,Lot's O' Nuts,Wicked Choccy's,30,2.316,36.01,9.316,271.2,406.8,1.412,9.316,271.2,-64.013,-9.843,-42.345,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Second Class,Lot's O' Nuts,Secret Factory,118,4.039,98.406,40.662,1072.8,1609.2,2.256,40.662,1072.8,-79.044,-5.383,-49.579,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Second Class,Lot's O' Nuts,Sugar Shack,118,3.465,85.691,40.662,1072.8,1609.2,2.256,40.662,1072.8,-53.607,-4.197,-33.843,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Second Class,Lot's O' Nuts,The Other Factory,118,4.262,105.601,40.662,1072.8,1609.2,2.256,40.662,1072.8,-88.931,-6.053,-55.78,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Second Class,Lot's O' Nuts,Wicked Choccy's,118,5.231,141.854,40.662,1072.8,1609.2,2.256,40.662,1072.8,-131.901,-9.432,-63.773,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,Lot's O' Nuts,Secret Factory,336,5.972,275.291,121.788,3045.6,4568.4,3.146,121.788,3045.6,-89.836,-5.04,-55.918,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,Lot's O' Nuts,Sugar Shack,336,5.146,237.301,121.788,3045.6,4568.4,3.146,121.788,3045.6,-63.591,-3.793,-39.672,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,Lot's O' Nuts,The Other Factory,336,6.28,297.755,121.788,3045.6,4568.4,3.146,121.788,3045.6,-99.639,-5.778,-62.095,High,Do not reassign; keep current factory
+Wonka Bar - Fudge Mallows,Pacific,Standard Class,Lot's O' Nuts,Wicked Choccy's,336,8.135,400.158,121.788,3045.6,4568.4,3.146,121.788,3045.6,-158.608,-9.14,-63.656,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,First Class,Wicked Choccy's,Lot's O' Nuts,84,3.439,77.13,27.556,550.71,848.25,1.923,27.556,550.71,-78.781,-9.002,-50.869,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,First Class,Wicked Choccy's,Secret Factory,84,1.918,27.384,27.556,550.71,848.25,1.923,27.556,550.71,0.293,0.031,0.188,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Milk Chocolate,Atlantic,First Class,Wicked Choccy's,Sugar Shack,84,2.362,40.519,27.556,550.71,848.25,1.923,27.556,550.71,-22.783,-2.354,-14.612,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,First Class,Wicked Choccy's,The Other Factory,84,2.136,32.385,27.556,550.71,848.25,1.923,27.556,550.71,-11.049,-0.877,-6.98,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,Wicked Choccy's,Lot's O' Nuts,36,2.287,40.96,14.812,293.29,451.75,1.486,14.812,293.29,-53.855,-8.915,-35.879,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,Wicked Choccy's,Secret Factory,36,1.509,14.464,14.812,293.29,451.75,1.486,14.812,293.29,-1.571,0.119,-0.895,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,Wicked Choccy's,Sugar Shack,36,1.733,21.442,14.812,293.29,451.75,1.486,14.812,293.29,-16.58,-2.261,-10.852,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Same Day,Wicked Choccy's,The Other Factory,36,1.666,17.195,14.812,293.29,451.75,1.486,14.812,293.29,-12.078,-0.813,-7.572,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,Wicked Choccy's,Lot's O' Nuts,104,5.03,107.677,38.307,763.82,1176.5,2.379,38.307,763.82,-111.469,-9.082,-63.633,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,Wicked Choccy's,Secret Factory,104,2.396,38.839,38.307,763.82,1176.5,2.379,38.307,763.82,-0.705,-0.07,-0.451,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,Wicked Choccy's,Sugar Shack,104,3.029,57.275,38.307,763.82,1176.5,2.379,38.307,763.82,-27.328,-2.483,-17.39,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Second Class,Wicked Choccy's,The Other Factory,104,2.65,45.396,38.307,763.82,1176.5,2.379,38.307,763.82,-11.394,-0.928,-7.208,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,Wicked Choccy's,Lot's O' Nuts,402,7.801,434.094,167.949,3017.3,4647.5,3.655,167.949,3017.3,-113.458,-8.821,-63.528,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,Wicked Choccy's,Secret Factory,402,3.559,163.125,167.949,3017.3,4647.5,3.655,167.949,3017.3,2.604,0.16,1.626,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,Wicked Choccy's,Sugar Shack,402,4.564,225.755,167.949,3017.3,4647.5,3.655,167.949,3017.3,-24.892,-1.916,-15.702,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Atlantic,Standard Class,Wicked Choccy's,The Other Factory,402,4.136,194.331,167.949,3017.3,4647.5,3.655,167.949,3017.3,-13.173,-0.874,-8.253,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,First Class,Wicked Choccy's,Lot's O' Nuts,58,3.011,45.845,9.786,396.68,611.0,1.403,9.786,396.68,-114.638,-9.09,-63.636,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,First Class,Wicked Choccy's,Secret Factory,58,1.902,19.287,9.786,396.68,611.0,1.403,9.786,396.68,-35.564,-2.395,-22.297,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,First Class,Wicked Choccy's,Sugar Shack,58,2.549,33.359,9.786,396.68,611.0,1.403,9.786,396.68,-81.648,-5.943,-51.366,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,First Class,Wicked Choccy's,The Other Factory,58,1.575,12.95,9.786,396.68,611.0,1.403,9.786,396.68,-12.235,-0.798,-7.66,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Same Day,Wicked Choccy's,Lot's O' Nuts,15,2.098,17.122,2.554,139.26,214.5,1.203,2.554,139.26,-74.448,-10.461,-48.853,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Same Day,Wicked Choccy's,Secret Factory,15,1.606,8.046,2.554,139.26,214.5,1.203,2.554,139.26,-33.502,-3.944,-21.679,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Same Day,Wicked Choccy's,Sugar Shack,15,1.981,13.123,2.554,139.26,214.5,1.203,2.554,139.26,-64.745,-7.589,-41.883,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Same Day,Wicked Choccy's,The Other Factory,15,1.381,5.47,2.554,139.26,214.5,1.203,2.554,139.26,-14.807,-2.094,-9.722,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Second Class,Wicked Choccy's,Lot's O' Nuts,65,4.357,66.46,13.143,571.81,880.75,1.717,13.143,571.81,-153.725,-9.324,-63.73,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Second Class,Wicked Choccy's,Secret Factory,65,2.363,28.634,13.143,571.81,880.75,1.717,13.143,571.81,-37.595,-2.709,-23.64,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Second Class,Wicked Choccy's,Sugar Shack,65,3.412,49.108,13.143,571.81,880.75,1.717,13.143,571.81,-98.715,-6.29,-61.745,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Second Class,Wicked Choccy's,The Other Factory,65,1.927,18.934,13.143,571.81,880.75,1.717,13.143,571.81,-12.23,-1.013,-7.743,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,Wicked Choccy's,Lot's O' Nuts,190,6.497,189.146,38.55,1622.59,2499.25,2.102,38.55,1622.59,-209.102,-9.281,-63.712,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,Wicked Choccy's,Secret Factory,190,3.377,79.441,38.55,1622.59,2499.25,2.102,38.55,1622.59,-60.677,-2.52,-37.414,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,Wicked Choccy's,Sugar Shack,190,5.074,137.849,38.55,1622.59,2499.25,2.102,38.55,1622.59,-141.416,-6.12,-62.448,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Gulf,Standard Class,Wicked Choccy's,The Other Factory,190,2.584,52.732,38.55,1622.59,2499.25,2.102,38.55,1622.59,-22.937,-0.874,-14.112,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Interior,First Class,Wicked Choccy's,Lot's O' Nuts,72,2.301,39.488,38.109,550.71,848.25,2.281,38.109,550.71,-0.904,-0.25,-0.642,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Interior,First Class,Wicked Choccy's,Secret Factory,72,1.719,22.036,38.109,550.71,848.25,2.281,38.109,550.71,24.628,2.918,15.944,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,First Class,Wicked Choccy's,Sugar Shack,72,2.123,34.036,38.109,550.71,848.25,2.281,38.109,550.71,6.936,0.74,4.458,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Milk Chocolate,Interior,First Class,Wicked Choccy's,The Other Factory,72,1.735,21.763,38.109,550.71,848.25,2.281,38.109,550.71,23.909,2.968,15.533,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Same Day,Wicked Choccy's,Lot's O' Nuts,25,1.808,12.808,11.226,164.58,253.5,1.732,11.226,164.58,-4.384,-0.961,-3.015,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Interior,Same Day,Wicked Choccy's,Secret Factory,25,1.341,6.008,11.226,164.58,253.5,1.732,11.226,164.58,22.599,3.17,14.827,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Same Day,Wicked Choccy's,Sugar Shack,25,1.551,9.237,11.226,164.58,253.5,1.732,11.226,164.58,10.45,1.208,6.753,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Same Day,Wicked Choccy's,The Other Factory,25,1.401,6.614,11.226,164.58,253.5,1.732,11.226,164.58,19.132,2.803,12.6,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Second Class,Wicked Choccy's,Lot's O' Nuts,96,3.197,62.066,52.038,799.69,1231.75,2.73,52.038,799.69,-17.112,-1.254,-10.769,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Interior,Second Class,Wicked Choccy's,Secret Factory,96,1.92,26.911,52.038,799.69,1231.75,2.73,52.038,799.69,29.66,3.142,19.053,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Second Class,Wicked Choccy's,Sugar Shack,96,2.527,46.147,52.038,799.69,1231.75,2.73,52.038,799.69,7.445,0.737,4.762,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Milk Chocolate,Interior,Second Class,Wicked Choccy's,The Other Factory,96,2.026,29.21,52.038,799.69,1231.75,2.73,52.038,799.69,25.766,2.855,16.602,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Standard Class,Wicked Choccy's,Lot's O' Nuts,300,4.775,180.838,151.195,2274.58,3503.5,4.153,151.195,2274.58,-14.99,-1.303,-9.515,High,Do not reassign; keep current factory
+Wonka Bar - Milk Chocolate,Interior,Standard Class,Wicked Choccy's,Secret Factory,300,2.647,80.214,151.195,2274.58,3503.5,4.153,151.195,2274.58,36.248,3.121,22.997,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Standard Class,Wicked Choccy's,Sugar Shack,300,3.672,131.169,151.195,2274.58,3503.5,4.153,151.195,2274.58,11.578,0.88,7.299,Low,Reassign now
+Wonka Bar - Milk Chocolate,Interior,Standard Class,Wicked Choccy's,The Other Factory,300,2.89,89.371,151.195,2274.58,3503.5,4.153,151.195,2274.58,30.414,2.718,19.335,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,First Class,Wicked Choccy's,Lot's O' Nuts,96,1.837,31.216,108.478,715.29,1101.75,3.613,108.478,715.29,49.145,10.802,33.807,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,First Class,Wicked Choccy's,Secret Factory,96,2.804,75.332,108.478,715.29,1101.75,3.613,108.478,715.29,22.369,4.634,15.275,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,First Class,Wicked Choccy's,Sugar Shack,96,2.615,65.289,108.478,715.29,1101.75,3.613,108.478,715.29,27.62,6.038,18.987,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,First Class,Wicked Choccy's,The Other Factory,96,2.905,80.982,108.478,715.29,1101.75,3.613,108.478,715.29,19.598,3.844,13.296,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Same Day,Wicked Choccy's,Lot's O' Nuts,31,1.497,11.803,34.821,229.99,354.25,2.355,34.821,229.99,36.447,10.008,25.872,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Same Day,Wicked Choccy's,Secret Factory,31,1.997,23.698,34.821,229.99,354.25,2.355,34.821,229.99,15.203,4.836,11.056,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Same Day,Wicked Choccy's,Sugar Shack,31,1.855,19.912,34.821,229.99,354.25,2.355,34.821,229.99,21.215,6.482,15.322,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Same Day,Wicked Choccy's,The Other Factory,31,1.986,26.035,34.821,229.99,354.25,2.355,34.821,229.99,15.682,3.82,10.937,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Second Class,Wicked Choccy's,Lot's O' Nuts,126,2.275,46.347,147.054,983.26,1514.5,5.248,147.054,983.26,56.638,10.242,38.08,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Second Class,Wicked Choccy's,Secret Factory,126,4.052,101.255,147.054,983.26,1514.5,5.248,147.054,983.26,22.784,4.658,15.534,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Second Class,Wicked Choccy's,Sugar Shack,126,3.47,86.911,147.054,983.26,1514.5,5.248,147.054,983.26,33.87,6.117,22.769,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Second Class,Wicked Choccy's,The Other Factory,126,4.288,109.722,147.054,983.26,1514.5,5.248,147.054,983.26,18.278,3.797,12.485,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,Wicked Choccy's,Lot's O' Nuts,395,2.959,137.612,490.934,3319.03,5112.25,8.009,490.934,3319.03,63.054,10.645,42.091,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,Wicked Choccy's,Secret Factory,395,5.896,339.597,490.934,3319.03,5112.25,8.009,490.934,3319.03,26.386,4.56,17.655,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,Wicked Choccy's,Sugar Shack,395,5.137,297.34,490.934,3319.03,5112.25,8.009,490.934,3319.03,35.868,5.833,23.854,Low,Reassign now
+Wonka Bar - Milk Chocolate,Pacific,Standard Class,Wicked Choccy's,The Other Factory,395,6.152,363.696,490.934,3319.03,5112.25,8.009,490.934,3319.03,23.189,3.834,15.447,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,Lot's O' Nuts,Secret Factory,79,1.929,35.766,101.217,859.05,1204.05,3.45,101.217,859.05,44.08,7.619,29.495,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,Lot's O' Nuts,Sugar Shack,79,2.389,53.888,101.217,859.05,1204.05,3.45,101.217,859.05,30.741,5.509,20.649,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,Lot's O' Nuts,The Other Factory,79,2.132,41.682,101.217,859.05,1204.05,3.45,101.217,859.05,38.198,6.93,25.691,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,First Class,Lot's O' Nuts,Wicked Choccy's,79,1.915,35.077,101.217,859.05,1204.05,3.45,101.217,859.05,44.493,7.699,29.775,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,Lot's O' Nuts,Secret Factory,33,1.549,11.574,32.182,271.41,380.41,2.297,32.182,271.41,32.565,7.593,22.576,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,Lot's O' Nuts,Sugar Shack,33,1.759,16.559,32.182,271.41,380.41,2.297,32.182,271.41,23.424,5.756,16.357,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,Lot's O' Nuts,The Other Factory,33,1.702,14.048,32.182,271.41,380.41,2.297,32.182,271.41,25.922,6.681,18.226,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Same Day,Lot's O' Nuts,Wicked Choccy's,33,1.563,12.818,32.182,271.41,380.41,2.297,32.182,271.41,31.947,7.134,22.022,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,Lot's O' Nuts,Secret Factory,90,2.426,36.559,101.692,849.09,1190.09,5.067,101.692,849.09,52.117,7.671,34.339,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,Lot's O' Nuts,Sugar Shack,90,2.981,53.205,101.692,849.09,1190.09,5.067,101.692,849.09,41.173,5.71,26.988,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,Lot's O' Nuts,The Other Factory,90,2.68,43.432,101.692,849.09,1190.09,5.067,101.692,849.09,47.118,6.861,31.015,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Second Class,Lot's O' Nuts,Wicked Choccy's,90,2.417,37.071,101.692,849.09,1190.09,5.067,101.692,849.09,52.292,7.611,34.419,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,Lot's O' Nuts,Secret Factory,280,3.448,105.678,290.105,2412.81,3381.81,7.709,290.105,2412.81,55.274,7.644,36.222,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,Lot's O' Nuts,Sugar Shack,280,4.577,152.687,290.105,2412.81,3381.81,7.709,290.105,2412.81,40.624,5.695,26.652,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,Lot's O' Nuts,The Other Factory,280,3.955,124.773,290.105,2412.81,3381.81,7.709,290.105,2412.81,48.7,6.852,31.961,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Atlantic,Standard Class,Lot's O' Nuts,Wicked Choccy's,280,3.46,106.558,290.105,2412.81,3381.81,7.709,290.105,2412.81,55.113,7.607,36.111,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,Lot's O' Nuts,Secret Factory,39,1.943,12.671,28.296,298.8,418.8,2.98,28.296,298.8,34.794,5.229,22.968,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,Lot's O' Nuts,Sugar Shack,39,2.595,21.65,28.296,298.8,418.8,2.98,28.296,298.8,12.916,2.224,8.639,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,Lot's O' Nuts,The Other Factory,39,1.522,7.919,28.296,298.8,418.8,2.98,28.296,298.8,48.916,6.82,32.078,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,First Class,Lot's O' Nuts,Wicked Choccy's,39,1.43,6.629,28.296,298.8,418.8,2.98,28.296,298.8,52.025,7.251,34.115,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,Lot's O' Nuts,Secret Factory,15,1.542,6.872,16.077,169.32,237.32,2.075,16.077,169.32,25.707,5.436,17.599,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,Lot's O' Nuts,Sugar Shack,15,1.92,12.005,16.077,169.32,237.32,2.075,16.077,169.32,7.488,2.405,5.455,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,Lot's O' Nuts,The Other Factory,15,1.269,4.188,16.077,169.32,237.32,2.075,16.077,169.32,38.857,7.021,26.123,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Same Day,Lot's O' Nuts,Wicked Choccy's,15,1.225,3.438,16.077,169.32,237.32,2.075,16.077,169.32,40.994,7.464,27.582,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,Lot's O' Nuts,Secret Factory,65,2.298,24.231,58.074,592.62,830.62,4.36,58.074,592.62,47.287,5.711,30.656,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,Lot's O' Nuts,Sugar Shack,65,3.354,42.403,58.074,592.62,830.62,4.36,58.074,592.62,23.082,2.644,14.907,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,Lot's O' Nuts,The Other Factory,65,1.879,16.004,58.074,592.62,830.62,4.36,58.074,592.62,56.909,7.099,36.985,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Second Class,Lot's O' Nuts,Wicked Choccy's,65,1.683,11.273,58.074,592.62,830.62,4.36,58.074,592.62,61.39,7.897,39.993,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,Lot's O' Nuts,Secret Factory,174,3.441,66.342,153.865,1556.25,2181.25,6.503,153.865,1556.25,47.082,5.624,30.499,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,Lot's O' Nuts,Sugar Shack,174,5.177,114.1,153.865,1556.25,2181.25,6.503,153.865,1556.25,20.389,2.555,13.255,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,Lot's O' Nuts,The Other Factory,174,2.561,43.042,153.865,1556.25,2181.25,6.503,153.865,1556.25,60.623,7.121,39.222,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Gulf,Standard Class,Lot's O' Nuts,Wicked Choccy's,174,2.028,28.848,153.865,1556.25,2181.25,6.503,153.865,1556.25,68.82,8.033,44.506,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,Lot's O' Nuts,Secret Factory,55,1.557,13.797,33.687,515.43,722.43,2.391,33.687,515.43,34.892,3.859,22.479,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,Lot's O' Nuts,Sugar Shack,55,2.068,25.745,33.687,515.43,722.43,2.391,33.687,515.43,13.506,1.541,8.72,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,Lot's O' Nuts,The Other Factory,55,1.614,14.959,33.687,515.43,722.43,2.391,33.687,515.43,32.509,3.633,20.959,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,First Class,Lot's O' Nuts,Wicked Choccy's,55,2.202,27.444,33.687,515.43,722.43,2.391,33.687,515.43,7.906,1.211,5.228,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,Lot's O' Nuts,Secret Factory,25,1.225,4.657,13.549,189.24,265.24,1.93,13.549,189.24,36.507,4.699,23.784,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,Lot's O' Nuts,Sugar Shack,25,1.52,8.787,13.549,189.24,265.24,1.93,13.549,189.24,21.223,2.517,13.74,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,Lot's O' Nuts,The Other Factory,25,1.363,5.777,13.549,189.24,265.24,1.93,13.549,189.24,29.368,4.107,19.264,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Same Day,Lot's O' Nuts,Wicked Choccy's,25,1.697,10.004,13.549,189.24,265.24,1.93,13.549,189.24,12.058,1.873,7.984,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,Lot's O' Nuts,Secret Factory,106,1.915,26.765,69.933,1015.92,1423.92,3.267,69.933,1015.92,41.393,4.249,26.535,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,Lot's O' Nuts,Sugar Shack,106,2.535,49.03,69.933,1015.92,1423.92,3.267,69.933,1015.92,22.407,2.058,14.267,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,Lot's O' Nuts,The Other Factory,106,2.013,30.563,69.933,1015.92,1423.92,3.267,69.933,1015.92,38.401,3.875,24.591,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Second Class,Lot's O' Nuts,Wicked Choccy's,106,2.693,53.877,69.933,1015.92,1423.92,3.267,69.933,1015.92,17.568,1.58,11.173,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,Lot's O' Nuts,Secret Factory,263,2.664,69.423,158.475,2415.3,3385.3,4.627,158.475,2415.3,42.425,3.687,26.93,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,Lot's O' Nuts,Sugar Shack,263,3.685,114.638,158.475,2415.3,3385.3,4.627,158.475,2415.3,20.363,1.815,12.944,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,Lot's O' Nuts,The Other Factory,263,2.845,77.454,158.475,2415.3,3385.3,4.627,158.475,2415.3,38.498,3.355,24.441,Low,Reassign now
+Wonka Bar - Nutty Crunch Surprise,Interior,Standard Class,Lot's O' Nuts,Wicked Choccy's,263,4.195,135.743,158.475,2415.3,3385.3,4.627,158.475,2415.3,9.335,0.941,5.977,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,Lot's O' Nuts,Secret Factory,112,2.844,82.696,34.443,931.26,1305.26,1.811,34.443,931.26,-57.072,-5.181,-36.316,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,Lot's O' Nuts,Sugar Shack,112,2.654,71.796,34.443,931.26,1305.26,1.811,34.443,931.26,-46.564,-4.011,-29.543,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,Lot's O' Nuts,The Other Factory,112,2.928,88.879,34.443,931.26,1305.26,1.811,34.443,931.26,-61.692,-5.845,-39.353,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,First Class,Lot's O' Nuts,Wicked Choccy's,112,3.651,119.233,34.443,931.26,1305.26,1.811,34.443,931.26,-101.675,-9.105,-63.642,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,Lot's O' Nuts,Secret Factory,30,2.023,21.777,8.931,251.49,352.49,1.437,8.931,251.49,-40.824,-5.108,-26.538,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,Lot's O' Nuts,Sugar Shack,30,1.928,19.003,8.931,251.49,352.49,1.437,8.931,251.49,-34.161,-4.005,-22.099,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,Lot's O' Nuts,The Other Factory,30,2.019,23.377,8.931,251.49,352.49,1.437,8.931,251.49,-40.501,-5.744,-26.598,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Same Day,Lot's O' Nuts,Wicked Choccy's,30,2.372,31.537,8.931,251.49,352.49,1.437,8.931,251.49,-65.089,-8.989,-42.649,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,Lot's O' Nuts,Secret Factory,92,4.041,66.547,28.907,754.47,1057.47,2.299,28.907,754.47,-75.783,-4.989,-47.465,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,Lot's O' Nuts,Sugar Shack,92,3.441,57.343,28.907,754.47,1057.47,2.299,28.907,754.47,-49.681,-3.769,-31.316,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,Lot's O' Nuts,The Other Factory,92,4.264,71.901,28.907,754.47,1057.47,2.299,28.907,754.47,-85.475,-5.699,-53.564,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Second Class,Lot's O' Nuts,Wicked Choccy's,92,5.235,96.398,28.907,754.47,1057.47,2.299,28.907,754.47,-127.746,-8.945,-63.578,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,Lot's O' Nuts,Secret Factory,330,6.005,275.73,115.304,3090.09,4331.09,3.039,115.304,3090.09,-97.579,-5.192,-60.624,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,Lot's O' Nuts,Sugar Shack,330,5.199,238.857,115.304,3090.09,4331.09,3.039,115.304,3090.09,-71.05,-3.998,-44.229,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,Lot's O' Nuts,The Other Factory,330,6.27,296.467,115.304,3090.09,4331.09,3.039,115.304,3090.09,-106.308,-5.863,-62.345,High,Do not reassign; keep current factory
+Wonka Bar - Nutty Crunch Surprise,Pacific,Standard Class,Lot's O' Nuts,Wicked Choccy's,330,8.152,396.883,115.304,3090.09,4331.09,3.039,115.304,3090.09,-168.223,-9.112,-63.645,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,Wicked Choccy's,Lot's O' Nuts,86,3.463,88.943,31.204,735.0,1125.0,1.935,31.204,735.0,-78.958,-7.856,-50.517,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,Wicked Choccy's,Secret Factory,86,1.934,31.975,31.204,735.0,1125.0,1.935,31.204,735.0,0.048,-0.105,-0.013,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,Wicked Choccy's,Sugar Shack,86,2.388,47.299,31.204,735.0,1125.0,1.935,31.204,735.0,-23.397,-2.19,-14.914,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,First Class,Wicked Choccy's,The Other Factory,86,2.146,37.278,31.204,735.0,1125.0,1.935,31.204,735.0,-10.877,-0.826,-6.857,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,Wicked Choccy's,Lot's O' Nuts,27,2.307,31.078,11.291,262.15,401.25,1.498,11.291,262.15,-53.985,-7.548,-35.41,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,Wicked Choccy's,Secret Factory,27,1.518,10.693,11.291,262.15,401.25,1.498,11.291,262.15,-1.317,0.228,-0.699,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,Wicked Choccy's,Sugar Shack,27,1.752,16.143,11.291,262.15,401.25,1.498,11.291,262.15,-16.987,-1.851,-10.932,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Same Day,Wicked Choccy's,The Other Factory,27,1.663,12.84,11.291,262.15,401.25,1.498,11.291,262.15,-11.032,-0.591,-6.855,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,Wicked Choccy's,Lot's O' Nuts,121,5.002,140.48,53.084,1161.3,1777.5,2.467,53.084,1161.3,-102.718,-7.526,-63.01,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,Wicked Choccy's,Secret Factory,121,2.399,50.544,53.084,1161.3,1777.5,2.467,53.084,1161.3,2.774,0.219,1.752,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,Wicked Choccy's,Sugar Shack,121,2.965,72.673,53.084,1161.3,1777.5,2.467,53.084,1161.3,-20.161,-1.687,-12.771,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Second Class,Wicked Choccy's,The Other Factory,121,2.678,60.653,53.084,1161.3,1777.5,2.467,53.084,1161.3,-8.537,-0.652,-5.383,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,Wicked Choccy's,Lot's O' Nuts,318,7.674,334.523,121.073,2775.85,4248.75,3.415,121.073,2775.85,-124.75,-7.69,-63.076,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,Wicked Choccy's,Secret Factory,318,3.412,119.478,121.073,2775.85,4248.75,3.415,121.073,2775.85,0.064,0.057,0.061,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,Wicked Choccy's,Sugar Shack,318,4.557,175.455,121.073,2775.85,4248.75,3.415,121.073,2775.85,-33.45,-1.959,-20.854,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Atlantic,Standard Class,Wicked Choccy's,The Other Factory,318,3.907,141.332,121.073,2775.85,4248.75,3.415,121.073,2775.85,-14.411,-0.73,-8.939,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,Wicked Choccy's,Lot's O' Nuts,41,3.122,38.344,7.867,372.4,570.0,1.379,7.867,372.4,-126.385,-8.184,-63.274,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,Wicked Choccy's,Secret Factory,41,1.994,16.545,7.867,372.4,570.0,1.379,7.867,372.4,-44.623,-2.33,-27.706,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,Wicked Choccy's,Sugar Shack,41,2.629,27.885,7.867,372.4,570.0,1.379,7.867,372.4,-90.638,-5.375,-56.533,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,First Class,Wicked Choccy's,The Other Factory,41,1.67,11.806,7.867,372.4,570.0,1.379,7.867,372.4,-21.11,-1.058,-13.089,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,Wicked Choccy's,Lot's O' Nuts,15,2.113,10.784,1.722,107.8,165.0,1.178,1.722,107.8,-79.334,-8.406,-50.963,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,Wicked Choccy's,Secret Factory,15,1.651,5.243,1.722,107.8,165.0,1.178,1.722,107.8,-40.184,-3.266,-25.417,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,Wicked Choccy's,Sugar Shack,15,2.051,8.663,1.722,107.8,165.0,1.178,1.722,107.8,-74.086,-6.438,-47.027,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Same Day,Wicked Choccy's,The Other Factory,15,1.383,3.155,1.722,107.8,165.0,1.178,1.722,107.8,-17.37,-1.329,-10.954,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,Wicked Choccy's,Lot's O' Nuts,60,4.469,57.94,11.001,568.4,870.0,1.679,11.001,568.4,-166.087,-8.258,-63.303,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,Wicked Choccy's,Secret Factory,60,2.317,22.896,11.001,568.4,870.0,1.679,11.001,568.4,-37.947,-2.093,-23.605,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,Wicked Choccy's,Sugar Shack,60,3.335,40.47,11.001,568.4,870.0,1.679,11.001,568.4,-98.556,-5.185,-61.208,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Second Class,Wicked Choccy's,The Other Factory,60,1.949,16.253,11.001,568.4,870.0,1.679,11.001,568.4,-16.036,-0.924,-9.991,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,Wicked Choccy's,Lot's O' Nuts,210,6.48,181.222,37.497,1825.25,2793.75,2.105,37.497,1825.25,-207.871,-7.874,-63.15,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,Wicked Choccy's,Secret Factory,210,3.401,77.141,37.497,1825.25,2793.75,2.105,37.497,1825.25,-61.607,-2.172,-37.833,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,Wicked Choccy's,Sugar Shack,210,5.145,133.765,37.497,1825.25,2793.75,2.105,37.497,1825.25,-144.423,-5.274,-62.11,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Gulf,Standard Class,Wicked Choccy's,The Other Factory,210,2.582,50.273,37.497,1825.25,2793.75,2.105,37.497,1825.25,-22.686,-0.7,-13.892,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,Wicked Choccy's,Lot's O' Nuts,51,2.306,28.392,27.356,467.95,716.25,2.282,27.356,467.95,-1.054,-0.221,-0.721,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,Wicked Choccy's,Secret Factory,51,1.696,15.578,27.356,467.95,716.25,2.282,27.356,467.95,25.706,2.517,16.43,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,Wicked Choccy's,Sugar Shack,51,2.11,25.041,27.356,467.95,716.25,2.282,27.356,467.95,7.544,0.495,4.724,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Interior,First Class,Wicked Choccy's,The Other Factory,51,1.709,15.104,27.356,467.95,716.25,2.282,27.356,467.95,25.138,2.618,16.13,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,Wicked Choccy's,Lot's O' Nuts,28,1.853,14.405,12.127,218.05,333.75,1.74,12.127,218.05,-6.494,-1.045,-4.314,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,Wicked Choccy's,Secret Factory,28,1.321,6.347,12.127,218.05,333.75,1.74,12.127,218.05,24.04,2.651,15.484,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,Wicked Choccy's,Sugar Shack,28,1.606,11.161,12.127,218.05,333.75,1.74,12.127,218.05,7.693,0.443,4.793,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Interior,Same Day,Wicked Choccy's,The Other Factory,28,1.366,6.797,12.127,218.05,333.75,1.74,12.127,218.05,21.474,2.444,13.862,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,Wicked Choccy's,Lot's O' Nuts,77,3.165,46.2,38.762,683.55,1046.25,2.765,38.762,683.55,-14.482,-1.088,-9.124,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,Wicked Choccy's,Secret Factory,77,1.971,19.731,38.762,683.55,1046.25,2.765,38.762,683.55,28.722,2.784,18.347,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,Wicked Choccy's,Sugar Shack,77,2.533,33.139,38.762,683.55,1046.25,2.765,38.762,683.55,8.375,0.823,5.354,Medium,Pilot on a share of orders and monitor
+Wonka Bar - Triple Dazzle Caramel,Interior,Second Class,Wicked Choccy's,The Other Factory,77,2.066,22.249,38.762,683.55,1046.25,2.765,38.762,683.55,25.283,2.416,16.136,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,Wicked Choccy's,Lot's O' Nuts,282,4.733,162.319,137.078,2415.7,3697.5,4.145,137.078,2415.7,-14.18,-1.045,-8.926,High,Do not reassign; keep current factory
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,Wicked Choccy's,Secret Factory,282,2.608,70.475,137.078,2415.7,3697.5,4.145,137.078,2415.7,37.091,2.757,23.358,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,Wicked Choccy's,Sugar Shack,282,3.684,118.68,137.078,2415.7,3697.5,4.145,137.078,2415.7,11.115,0.762,6.973,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Interior,Standard Class,Wicked Choccy's,The Other Factory,282,2.831,78.251,137.078,2415.7,3697.5,4.145,137.078,2415.7,31.708,2.435,19.999,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,Wicked Choccy's,Lot's O' Nuts,96,1.761,29.88,113.533,906.5,1387.5,3.575,113.533,906.5,50.759,9.228,34.146,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,Wicked Choccy's,Secret Factory,96,2.797,78.402,113.533,906.5,1387.5,3.575,113.533,906.5,21.779,3.875,14.617,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,Wicked Choccy's,Sugar Shack,96,2.628,69.263,113.533,906.5,1387.5,3.575,113.533,906.5,26.487,4.884,17.845,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,First Class,Wicked Choccy's,The Other Factory,96,2.886,83.603,113.533,906.5,1387.5,3.575,113.533,906.5,19.295,3.302,12.898,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,Wicked Choccy's,Lot's O' Nuts,43,1.466,13.619,51.312,401.8,615.0,2.404,51.312,401.8,39.008,9.381,27.158,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,Wicked Choccy's,Secret Factory,43,2.025,35.641,51.312,401.8,615.0,2.404,51.312,401.8,15.765,3.9,11.019,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,Wicked Choccy's,Sugar Shack,43,1.931,31.341,51.312,401.8,615.0,2.404,51.312,401.8,19.663,4.971,13.786,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Same Day,Wicked Choccy's,The Other Factory,43,2.033,38.02,51.312,401.8,615.0,2.404,51.312,401.8,15.42,3.308,10.575,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,Wicked Choccy's,Lot's O' Nuts,119,2.248,38.991,131.675,1019.2,1560.0,5.231,131.675,1019.2,57.019,9.094,37.849,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,Wicked Choccy's,Secret Factory,119,4.018,90.635,131.675,1019.2,1560.0,5.231,131.675,1019.2,23.198,4.027,15.529,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,Wicked Choccy's,Sugar Shack,119,3.446,77.999,131.675,1019.2,1560.0,5.231,131.675,1019.2,34.131,5.266,22.585,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Second Class,Wicked Choccy's,The Other Factory,119,4.265,98.001,131.675,1019.2,1560.0,5.231,131.675,1019.2,18.47,3.304,12.404,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,Wicked Choccy's,Lot's O' Nuts,408,3.042,140.254,489.305,3763.2,5760.0,8.168,489.305,3763.2,62.764,9.275,41.369,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,Wicked Choccy's,Secret Factory,408,6.033,339.89,489.305,3763.2,5760.0,8.168,489.305,3763.2,26.138,3.97,17.271,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,Wicked Choccy's,Sugar Shack,408,5.221,294.966,489.305,3763.2,5760.0,8.168,489.305,3763.2,36.083,5.164,23.715,Low,Reassign now
+Wonka Bar - Triple Dazzle Caramel,Pacific,Standard Class,Wicked Choccy's,The Other Factory,408,6.296,365.08,489.305,3763.2,5760.0,8.168,489.305,3763.2,22.919,3.301,15.072,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,Lot's O' Nuts,Secret Factory,110,1.912,40.762,115.724,987.5,1422.0,3.435,115.724,987.5,44.35,7.591,29.647,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,Lot's O' Nuts,Sugar Shack,110,2.339,59.184,115.724,987.5,1422.0,3.435,115.724,987.5,31.906,5.726,21.434,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,Lot's O' Nuts,The Other Factory,110,2.151,49.442,115.724,987.5,1422.0,3.435,115.724,987.5,37.381,6.712,25.114,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,First Class,Lot's O' Nuts,Wicked Choccy's,110,1.962,43.745,115.724,987.5,1422.0,3.435,115.724,987.5,42.886,7.289,28.647,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,Lot's O' Nuts,Secret Factory,34,1.536,11.772,34.568,300.0,432.0,2.312,34.568,300.0,33.536,7.599,23.161,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,Lot's O' Nuts,Sugar Shack,34,1.767,18.083,34.568,300.0,432.0,2.312,34.568,300.0,23.562,5.495,16.335,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,Lot's O' Nuts,The Other Factory,34,1.677,14.054,34.568,300.0,432.0,2.312,34.568,300.0,27.438,6.838,19.198,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Same Day,Lot's O' Nuts,Wicked Choccy's,34,1.492,12.432,34.568,300.0,432.0,2.312,34.568,300.0,35.445,7.378,24.218,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,Lot's O' Nuts,Secret Factory,117,2.427,42.966,118.744,997.5,1436.4,5.059,118.744,997.5,52.03,7.597,34.256,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,Lot's O' Nuts,Sugar Shack,117,2.96,62.244,118.744,997.5,1436.4,5.059,118.744,997.5,41.485,5.664,27.157,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,Lot's O' Nuts,The Other Factory,117,2.717,50.866,118.744,997.5,1436.4,5.059,118.744,997.5,46.288,6.805,30.495,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Second Class,Lot's O' Nuts,Wicked Choccy's,117,2.505,43.56,118.744,997.5,1436.4,5.059,118.744,997.5,50.48,7.537,33.303,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,Lot's O' Nuts,Secret Factory,344,3.49,138.3,375.245,3112.5,4482.0,7.772,375.245,3112.5,55.092,7.613,36.1,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,Lot's O' Nuts,Sugar Shack,344,4.613,197.364,375.245,3112.5,4482.0,7.772,375.245,3112.5,40.643,5.715,26.672,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,Lot's O' Nuts,The Other Factory,344,4.021,163.237,375.245,3112.5,4482.0,7.772,375.245,3112.5,48.269,6.811,31.686,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Atlantic,Standard Class,Lot's O' Nuts,Wicked Choccy's,344,3.483,138.577,375.245,3112.5,4482.0,7.772,375.245,3112.5,55.182,7.604,36.151,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,Lot's O' Nuts,Secret Factory,46,1.905,16.955,42.352,417.5,601.2,3.085,42.352,417.5,38.251,6.083,25.384,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,Lot's O' Nuts,Sugar Shack,46,2.574,29.517,42.352,417.5,601.2,3.085,42.352,417.5,16.548,3.074,11.158,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,Lot's O' Nuts,The Other Factory,46,1.577,12.16,42.352,417.5,601.2,3.085,42.352,417.5,48.886,7.231,32.224,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,First Class,Lot's O' Nuts,Wicked Choccy's,46,1.331,7.848,42.352,417.5,601.2,3.085,42.352,417.5,56.843,8.264,37.411,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,Lot's O' Nuts,Secret Factory,12,1.642,5.092,10.704,102.5,147.6,2.132,10.704,102.5,22.984,5.476,15.981,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,Lot's O' Nuts,Sugar Shack,12,2.033,8.251,10.704,102.5,147.6,2.132,10.704,102.5,4.659,2.394,3.753,Medium,Pilot on a share of orders and monitor
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,Lot's O' Nuts,The Other Factory,12,1.37,3.503,10.704,102.5,147.6,2.132,10.704,102.5,35.729,7.026,24.248,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Same Day,Lot's O' Nuts,Wicked Choccy's,12,1.189,1.637,10.704,102.5,147.6,2.132,10.704,102.5,44.238,8.846,30.081,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,Lot's O' Nuts,Secret Factory,59,2.349,23.318,53.876,545.0,784.8,4.385,53.876,545.0,46.439,5.607,30.106,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,Lot's O' Nuts,Sugar Shack,59,3.388,39.784,53.876,545.0,784.8,4.385,53.876,545.0,22.748,2.586,14.683,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,Lot's O' Nuts,The Other Factory,59,1.917,15.612,53.876,545.0,784.8,4.385,53.876,545.0,56.292,7.021,36.584,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Second Class,Lot's O' Nuts,Wicked Choccy's,59,1.699,10.828,53.876,545.0,784.8,4.385,53.876,545.0,61.247,7.899,39.908,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,Lot's O' Nuts,Secret Factory,185,3.354,69.863,166.334,1705.0,2455.2,6.463,166.334,1705.0,48.098,5.658,31.122,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,Lot's O' Nuts,Sugar Shack,185,5.102,121.981,166.334,1705.0,2455.2,6.463,166.334,1705.0,21.059,2.601,13.676,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,Lot's O' Nuts,The Other Factory,185,2.517,45.055,166.334,1705.0,2455.2,6.463,166.334,1705.0,61.054,7.113,39.478,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Gulf,Standard Class,Lot's O' Nuts,Wicked Choccy's,185,2.063,32.399,166.334,1705.0,2455.2,6.463,166.334,1705.0,68.073,7.855,43.986,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,Lot's O' Nuts,Secret Factory,54,1.553,15.736,34.741,535.0,770.4,2.432,34.741,535.0,36.14,3.552,23.105,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,Lot's O' Nuts,Sugar Shack,54,2.028,26.304,34.741,535.0,770.4,2.432,34.741,535.0,16.596,1.577,10.588,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,Lot's O' Nuts,The Other Factory,54,1.664,17.086,34.741,535.0,770.4,2.432,34.741,535.0,31.564,3.3,20.258,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,First Class,Lot's O' Nuts,Wicked Choccy's,54,2.222,29.821,34.741,535.0,770.4,2.432,34.741,535.0,8.608,0.92,5.533,Medium,Pilot on a share of orders and monitor
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,Lot's O' Nuts,Secret Factory,15,1.455,5.738,7.647,142.5,205.2,1.722,7.647,142.5,15.502,1.339,9.837,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,Lot's O' Nuts,Sugar Shack,15,1.645,8.285,7.647,142.5,205.2,1.722,7.647,142.5,4.474,-0.448,2.505,Medium,Pilot on a share of orders and monitor
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,Lot's O' Nuts,The Other Factory,15,1.406,4.866,7.647,142.5,205.2,1.722,7.647,142.5,18.316,1.951,11.77,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Same Day,Lot's O' Nuts,Wicked Choccy's,15,1.751,8.645,7.647,142.5,205.2,1.722,7.647,142.5,-1.676,-0.7,-1.286,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,Lot's O' Nuts,Secret Factory,95,2.068,27.211,52.095,837.5,1206.0,3.058,52.095,837.5,32.368,2.971,20.609,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,Lot's O' Nuts,Sugar Shack,95,2.662,44.242,52.095,837.5,1206.0,3.058,52.095,837.5,12.946,0.938,8.143,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,Lot's O' Nuts,The Other Factory,95,2.034,26.496,52.095,837.5,1206.0,3.058,52.095,837.5,33.472,3.057,21.306,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Second Class,Lot's O' Nuts,Wicked Choccy's,95,2.739,46.715,52.095,837.5,1206.0,3.058,52.095,837.5,10.414,0.642,6.506,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,Lot's O' Nuts,Secret Factory,291,2.788,85.982,167.817,2687.5,3870.0,4.536,167.817,2687.5,38.541,3.045,24.343,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,Lot's O' Nuts,Sugar Shack,291,3.859,138.892,167.817,2687.5,3870.0,4.536,167.817,2687.5,14.929,1.076,9.388,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,Lot's O' Nuts,The Other Factory,291,2.855,86.577,167.817,2687.5,3870.0,4.536,167.817,2687.5,37.053,3.023,23.441,Low,Reassign now
+Wonka Bar -Scrumdiddlyumptious,Interior,Standard Class,Lot's O' Nuts,Wicked Choccy's,291,4.189,151.688,167.817,2687.5,3870.0,4.536,167.817,2687.5,7.651,0.6,4.831,Medium,Pilot on a share of orders and monitor
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,Lot's O' Nuts,Secret Factory,110,2.809,86.843,34.391,1022.5,1472.4,1.766,34.391,1022.5,-59.096,-5.13,-37.509,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,Lot's O' Nuts,Sugar Shack,110,2.638,76.925,34.391,1022.5,1472.4,1.766,34.391,1022.5,-49.378,-4.16,-31.291,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,Lot's O' Nuts,The Other Factory,110,2.882,92.651,34.391,1022.5,1472.4,1.766,34.391,1022.5,-63.209,-5.698,-40.205,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,First Class,Lot's O' Nuts,Wicked Choccy's,110,3.603,125.937,34.391,1022.5,1472.4,1.766,34.391,1022.5,-104.075,-8.953,-63.581,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,Lot's O' Nuts,Secret Factory,42,2.041,29.32,12.298,325.0,468.0,1.48,12.298,325.0,-37.896,-5.238,-24.833,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,Lot's O' Nuts,Sugar Shack,42,1.929,25.247,12.298,325.0,468.0,1.48,12.298,325.0,-30.305,-3.984,-19.777,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,Lot's O' Nuts,The Other Factory,42,2.032,31.581,12.298,325.0,468.0,1.48,12.298,325.0,-37.296,-5.933,-24.751,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Same Day,Lot's O' Nuts,Wicked Choccy's,42,2.435,42.086,12.298,325.0,468.0,1.48,12.298,325.0,-64.488,-9.166,-42.359,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,Lot's O' Nuts,Secret Factory,143,3.966,102.132,46.132,1190.0,1713.6,2.298,46.132,1190.0,-72.552,-4.706,-45.414,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,Lot's O' Nuts,Sugar Shack,143,3.392,87.817,46.132,1190.0,1713.6,2.298,46.132,1190.0,-47.599,-3.503,-29.961,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,Lot's O' Nuts,The Other Factory,143,4.211,110.72,46.132,1190.0,1713.6,2.298,46.132,1190.0,-83.208,-5.428,-52.096,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Second Class,Lot's O' Nuts,Wicked Choccy's,143,5.199,148.933,46.132,1190.0,1713.6,2.298,46.132,1190.0,-126.195,-8.639,-63.455,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,Lot's O' Nuts,Secret Factory,365,5.943,287.147,122.922,3292.5,4741.2,3.052,122.922,3292.5,-94.75,-4.988,-58.845,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,Lot's O' Nuts,Sugar Shack,365,5.149,248.491,122.922,3292.5,4741.2,3.052,122.922,3292.5,-68.707,-3.814,-42.75,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,Lot's O' Nuts,The Other Factory,365,6.227,309.583,122.922,3292.5,4741.2,3.052,122.922,3292.5,-104.059,-5.669,-62.268,High,Do not reassign; keep current factory
+Wonka Bar -Scrumdiddlyumptious,Pacific,Standard Class,Lot's O' Nuts,Wicked Choccy's,365,8.106,416.01,122.922,3292.5,4741.2,3.052,122.922,3292.5,-165.631,-8.902,-63.561,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,First Class,Secret Factory,Lot's O' Nuts,8,3.449,10.961,3.729,24.7,47.5,1.936,3.729,24.7,-78.196,-29.279,-58.629,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,First Class,Secret Factory,Sugar Shack,8,2.412,5.729,3.729,24.7,47.5,1.936,3.729,24.7,-24.62,-8.098,-18.011,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,First Class,Secret Factory,The Other Factory,8,2.15,4.45,3.729,24.7,47.5,1.936,3.729,24.7,-11.079,-2.916,-7.814,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,First Class,Secret Factory,Wicked Choccy's,8,1.934,3.892,3.729,24.7,47.5,1.936,3.729,24.7,0.075,-0.659,-0.218,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Atlantic,Same Day,Secret Factory,Lot's O' Nuts,1,2.243,2.019,0.69,4.55,8.75,1.446,0.69,4.55,-55.157,-29.204,-44.776,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Same Day,Secret Factory,Sugar Shack,1,1.761,1.07,0.69,4.55,8.75,1.446,0.69,4.55,-21.817,-8.354,-16.432,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Same Day,Secret Factory,The Other Factory,1,1.55,0.803,0.69,4.55,8.75,1.446,0.69,4.55,-7.231,-2.472,-5.327,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Same Day,Secret Factory,Wicked Choccy's,1,1.458,0.661,0.69,4.55,8.75,1.446,0.69,4.55,-0.873,0.641,-0.267,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Second Class,Secret Factory,Lot's O' Nuts,3,5.199,2.734,1.023,5.85,11.25,2.518,1.023,5.85,-106.449,-29.248,-71.699,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Second Class,Secret Factory,Sugar Shack,3,3.029,1.457,1.023,5.85,11.25,2.518,1.023,5.85,-20.304,-7.415,-15.148,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Second Class,Secret Factory,The Other Factory,3,2.705,1.184,1.023,5.85,11.25,2.518,1.023,5.85,-7.402,-2.742,-5.538,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Second Class,Secret Factory,Wicked Choccy's,3,2.423,0.958,1.023,5.85,11.25,2.518,1.023,5.85,3.773,1.123,2.713,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Atlantic,Standard Class,Secret Factory,Lot's O' Nuts,22,7.642,23.988,8.554,52.65,101.25,3.356,8.554,52.65,-127.691,-29.315,-71.726,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Standard Class,Secret Factory,Sugar Shack,22,4.563,12.599,8.554,52.65,101.25,3.356,8.554,52.65,-35.941,-7.683,-24.638,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Standard Class,Secret Factory,The Other Factory,22,3.802,10.117,8.554,52.65,101.25,3.356,8.554,52.65,-13.27,-2.97,-9.15,High,Do not reassign; keep current factory
+Wonka Gum,Atlantic,Standard Class,Secret Factory,Wicked Choccy's,22,3.329,8.633,8.554,52.65,101.25,3.356,8.554,52.65,0.827,-0.151,0.436,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Gulf,First Class,Secret Factory,Lot's O' Nuts,4,3.025,5.549,2.328,14.95,28.75,1.927,2.328,14.95,-56.951,-21.544,-42.788,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,First Class,Secret Factory,Sugar Shack,4,2.63,4.095,2.328,14.95,28.75,1.927,2.328,14.95,-36.475,-11.82,-26.613,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,First Class,Secret Factory,The Other Factory,4,1.51,1.376,2.328,14.95,28.75,1.927,2.328,14.95,21.668,6.369,15.548,Low,Reassign now
+Wonka Gum,Gulf,First Class,Secret Factory,Wicked Choccy's,4,1.239,0.904,2.328,14.95,28.75,1.927,2.328,14.95,35.725,9.526,25.245,Low,Reassign now
+Wonka Gum,Gulf,Same Day,Secret Factory,Lot's O' Nuts,1,2.244,1.098,0.431,2.6,5.0,1.646,0.431,2.6,-36.317,-25.68,-32.062,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Same Day,Secret Factory,Sugar Shack,1,1.998,0.723,0.431,2.6,5.0,1.646,0.431,2.6,-21.334,-11.23,-17.292,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Same Day,Secret Factory,The Other Factory,1,1.442,0.354,0.431,2.6,5.0,1.646,0.431,2.6,12.424,2.946,8.633,Low,Reassign now
+Wonka Gum,Gulf,Same Day,Secret Factory,Wicked Choccy's,1,1.077,0.156,0.431,2.6,5.0,1.646,0.431,2.6,34.599,10.578,24.991,Low,Reassign now
+Wonka Gum,Gulf,Second Class,Secret Factory,Lot's O' Nuts,9,4.316,8.684,4.249,23.4,45.0,2.499,4.249,23.4,-72.72,-18.954,-51.213,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Second Class,Secret Factory,Sugar Shack,9,3.533,6.985,4.249,23.4,45.0,2.499,4.249,23.4,-41.38,-11.69,-29.504,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Second Class,Secret Factory,The Other Factory,9,1.99,2.729,4.249,23.4,45.0,2.499,4.249,23.4,20.374,6.498,14.823,Low,Reassign now
+Wonka Gum,Gulf,Second Class,Secret Factory,Wicked Choccy's,9,1.791,2.022,4.249,23.4,45.0,2.499,4.249,23.4,28.339,9.517,20.81,Low,Reassign now
+Wonka Gum,Gulf,Standard Class,Secret Factory,Lot's O' Nuts,10,6.618,8.767,3.664,23.4,45.0,3.453,3.664,23.4,-91.647,-21.809,-63.712,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Standard Class,Secret Factory,Sugar Shack,10,5.186,6.38,3.664,23.4,45.0,3.453,3.664,23.4,-50.188,-11.61,-34.757,High,Do not reassign; keep current factory
+Wonka Gum,Gulf,Standard Class,Secret Factory,The Other Factory,10,2.619,2.418,3.664,23.4,45.0,3.453,3.664,23.4,24.152,5.325,16.621,Low,Reassign now
+Wonka Gum,Gulf,Standard Class,Secret Factory,Wicked Choccy's,10,1.98,1.676,3.664,23.4,45.0,3.453,3.664,23.4,42.652,8.494,28.989,Low,Reassign now
+Wonka Gum,Interior,First Class,Secret Factory,Lot's O' Nuts,9,2.35,5.929,2.994,24.7,47.5,1.671,2.994,24.7,-40.667,-11.883,-29.153,High,Do not reassign; keep current factory
+Wonka Gum,Interior,First Class,Secret Factory,Sugar Shack,9,2.185,4.919,2.994,24.7,47.5,1.671,2.994,24.7,-30.771,-7.793,-21.58,High,Do not reassign; keep current factory
+Wonka Gum,Interior,First Class,Secret Factory,The Other Factory,9,1.633,3.065,2.994,24.7,47.5,1.671,2.994,24.7,2.274,-0.288,1.249,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Interior,First Class,Secret Factory,Wicked Choccy's,9,2.223,5.356,2.994,24.7,47.5,1.671,2.994,24.7,-33.074,-9.563,-23.669,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Same Day,Secret Factory,Lot's O' Nuts,2,2.054,2.079,0.377,5.85,11.25,1.038,0.377,5.85,-97.868,-29.101,-70.361,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Same Day,Secret Factory,Sugar Shack,2,1.44,0.796,0.377,5.85,11.25,1.038,0.377,5.85,-38.699,-7.176,-26.089,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Same Day,Secret Factory,The Other Factory,2,1.29,0.806,0.377,5.85,11.25,1.038,0.377,5.85,-24.282,-7.347,-17.508,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Same Day,Secret Factory,Wicked Choccy's,2,1.644,1.121,0.377,5.85,11.25,1.038,0.377,5.85,-58.367,-12.723,-40.109,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Second Class,Secret Factory,Lot's O' Nuts,4,2.802,2.239,1.741,11.05,21.25,2.165,1.741,11.05,-29.408,-4.504,-19.447,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Second Class,Secret Factory,Sugar Shack,4,2.356,2.13,1.741,11.05,21.25,2.165,1.741,11.05,-8.822,-3.521,-6.702,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Second Class,Secret Factory,The Other Factory,4,2.329,1.652,1.741,11.05,21.25,2.165,1.741,11.05,-7.568,0.809,-4.217,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Second Class,Secret Factory,Wicked Choccy's,4,3.172,2.824,1.741,11.05,21.25,2.165,1.741,11.05,-46.488,-9.798,-31.812,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Standard Class,Secret Factory,Lot's O' Nuts,14,5.237,9.738,2.272,31.2,60.0,2.365,2.272,31.2,-121.476,-23.93,-69.572,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Standard Class,Secret Factory,Sugar Shack,14,3.609,5.109,2.272,31.2,60.0,2.365,2.272,31.2,-52.608,-9.092,-35.202,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Standard Class,Secret Factory,The Other Factory,14,2.722,3.523,2.272,31.2,60.0,2.365,2.272,31.2,-15.119,-4.011,-10.676,High,Do not reassign; keep current factory
+Wonka Gum,Interior,Standard Class,Secret Factory,Wicked Choccy's,14,3.886,5.667,2.272,31.2,60.0,2.365,2.272,31.2,-64.346,-10.881,-42.96,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,First Class,Secret Factory,Lot's O' Nuts,6,1.943,1.279,2.719,8.45,16.25,2.757,2.719,8.45,29.539,17.047,24.542,Low,Reassign now
+Wonka Gum,Pacific,First Class,Secret Factory,Sugar Shack,6,2.573,2.328,2.719,8.45,16.25,2.757,2.719,8.45,6.684,4.634,5.864,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Pacific,First Class,Secret Factory,The Other Factory,6,2.931,2.968,2.719,8.45,16.25,2.757,2.719,8.45,-6.305,-2.938,-4.958,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,First Class,Secret Factory,Wicked Choccy's,6,3.641,4.022,2.719,8.45,16.25,2.757,2.719,8.45,-32.055,-15.414,-25.399,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Same Day,Secret Factory,Lot's O' Nuts,3,1.337,0.914,2.301,9.1,17.5,1.784,2.301,9.1,25.047,15.235,21.122,Low,Reassign now
+Wonka Gum,Pacific,Same Day,Secret Factory,Sugar Shack,3,1.771,2.296,2.301,9.1,17.5,1.784,2.301,9.1,0.713,0.052,0.449,Medium,Pilot on a share of orders and monitor
+Wonka Gum,Pacific,Same Day,Secret Factory,The Other Factory,3,1.847,2.328,2.301,9.1,17.5,1.784,2.301,9.1,-3.557,-0.301,-2.255,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Same Day,Secret Factory,Wicked Choccy's,3,2.225,3.456,2.301,9.1,17.5,1.784,2.301,9.1,-24.734,-12.696,-19.919,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Second Class,Secret Factory,Lot's O' Nuts,8,2.329,2.31,5.56,16.25,31.25,4.009,5.56,16.25,41.921,20.004,33.154,Low,Reassign now
+Wonka Gum,Pacific,Second Class,Secret Factory,Sugar Shack,8,3.419,4.838,5.56,16.25,31.25,4.009,5.56,16.25,14.73,4.447,10.617,Low,Reassign now
+Wonka Gum,Pacific,Second Class,Secret Factory,The Other Factory,8,4.251,5.968,5.56,16.25,31.25,4.009,5.56,16.25,-6.028,-2.509,-4.62,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Second Class,Secret Factory,Wicked Choccy's,8,5.25,7.998,5.56,16.25,31.25,4.009,5.56,16.25,-30.94,-15.004,-24.566,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Standard Class,Secret Factory,Lot's O' Nuts,11,2.793,2.056,5.31,16.25,31.25,5.899,5.31,16.25,52.653,20.021,39.6,Low,Reassign now
+Wonka Gum,Pacific,Standard Class,Secret Factory,Sugar Shack,11,5.209,4.776,5.31,16.25,31.25,5.899,5.31,16.25,11.689,3.287,8.328,Low,Reassign now
+Wonka Gum,Pacific,Standard Class,Secret Factory,The Other Factory,11,6.095,5.602,5.31,16.25,31.25,5.899,5.31,16.25,-3.323,-1.801,-2.714,High,Do not reassign; keep current factory
+Wonka Gum,Pacific,Standard Class,Secret Factory,Wicked Choccy's,11,7.978,7.632,5.31,16.25,31.25,5.899,5.31,16.25,-35.25,-14.288,-26.865,High,Do not reassign; keep current factory

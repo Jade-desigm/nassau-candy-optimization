@@ -1,0 +1,10 @@
+{
+ "lead_time_reduction_pct": 41.90736341481591,
+ "profit_stability_pct": 88.31168831168831,
+ "confidence": 88.53606364956897,
+ "coverage_pct": 67.53246753246754,
+ "best_model": "Gradient Boosting",
+ "rows_removed": 179,
+ "raw_corr": 0.011106149735958944,
+ "rate": 0.00014841406122619271
+}

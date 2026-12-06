@@ -26,22 +26,22 @@ if mode!="All": D=D[D['Ship Mode']==mode]
 D['Score']=w/100*D['lt_red_pct'].clip(-100,100)+(1-w/100)*D['profit_chg_pct'].clip(-100,100)
 D['Risk']=D.apply(risk,axis=1); D['Action']=D['Risk'].map(ACT)
 keys=['Product Name','Region','Ship Mode']
-D=D[D['lt_red_pct']>0]  # only alternatives that actually cut lead time; other routes stay at their current factory
 best=D.sort_values('Score',ascending=False).groupby(keys).head(1)
 best=best.assign(Reliable=best['Orders']>=min_orders)
 rel=best[best.Reliable]
+imp=rel[rel['lt_red_pct']>0]   # reliable routes where an alternative factory really cuts lead time
 t1,t2,t3,t4=st.tabs(["Recommendation Dashboard","Factory Optimization Simulator","What-If Analysis","Risk & Impact Panel"])
 with t1:
     c=st.columns(4)
-    lt=(rel['lt_red_pct']*rel['Orders']).sum()/rel['Orders'].sum() if len(rel) else 0
-    c[0].metric("Lead Time Reduction %",f"{lt:.1f}%",f"{int(rel['Orders'].sum()):,} orders")
-    c[1].metric("Profit Impact Stability",f"{(rel['profit_chg_pct']>-3).mean()*100 if len(rel) else 0:.0f}%",f"{int((rel['profit_chg_pct']>-3).sum())} of {len(rel)} routes")
+    lt=(imp['lt_red_pct']*imp['Orders']).sum()/imp['Orders'].sum() if len(imp) else 0
+    c[0].metric("Lead Time Reduction %",f"{lt:.1f}%",f"{int(imp['Orders'].sum()):,} orders")
+    c[1].metric("Profit Impact Stability",f"{(imp['profit_chg_pct']>-3).mean()*100 if len(imp) else 0:.0f}%",f"{int((imp['profit_chg_pct']>-3).sum())} of {len(imp)} routes")
     conf=json.load(open('kpis.json'))['confidence']
     c[2].metric("Scenario Confidence Score",f"{conf:.0f}%","best model MAE 0.48 days")
     c[3].metric("Recommendation Coverage",f"{len(rel)/max(len(best),1)*100:.0f}%",f"{len(rel)} of {len(best)} combinations")
     st.subheader("Top recommendations")
     cols=['Product Name','Region','Ship Mode','Current Factory','Alternative Factory','Orders','lt_red_pct','profit_chg_pct','Score','Risk','Action']
-    top=rel.sort_values('Score',ascending=False)[cols].rename(columns={'lt_red_pct':'Lead time reduction %','profit_chg_pct':'Profit change %','Alternative Factory':'Recommended Factory'}).round(1)
+    top=imp.sort_values('Score',ascending=False)[cols].rename(columns={'lt_red_pct':'Lead time cut %','profit_chg_pct':'Profit change %','Alternative Factory':'To Factory','Current Factory':'From Factory'}).round(1)
     st.dataframe(top.head(15),width='stretch',hide_index=True)
     st.download_button("Download all recommendations (CSV)",top.to_csv(index=False),"recommendations.csv")
     st.subheader("Model comparison"); st.dataframe(M,hide_index=True)
@@ -58,8 +58,8 @@ with t2:
     st.bar_chart(sub.set_index('Alternative Factory')[['Lead time reduction %','Profit change %']])
 with t3:
     st.subheader("Current vs recommended factory (your selected filters)")
-    if len(rel):
-        a=rel.groupby('Alternative Factory').agg(Orders=('Orders','sum'),Combinations=('Score','size'),AvgLT=('lt_red_pct','mean'),AvgProfit=('profit_chg_pct','mean')).round(1).reset_index()
+    if len(imp):
+        a=imp.groupby('Alternative Factory').agg(Orders=('Orders','sum'),Combinations=('Score','size'),AvgLT=('lt_red_pct','mean'),AvgProfit=('profit_chg_pct','mean')).round(1).reset_index()
         st.dataframe(a.rename(columns={'Alternative Factory':'Recommended Factory','AvgLT':'Avg lead time reduction %','AvgProfit':'Avg profit change %'}),hide_index=True,width='stretch')
         st.write("Move the speed-vs-profit slider in the sidebar to see how the recommended factory changes.")
     else: st.info("No combination meets the minimum order count for these filters.")

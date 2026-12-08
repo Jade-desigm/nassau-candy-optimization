@@ -1,10 +1,17 @@
 {
- "lead_time_reduction_pct": 41.90736341481591,
- "profit_stability_pct": 88.31168831168831,
- "confidence": 88.53606364956897,
+ "lead_time_reduction_pct": 0.0,
+ "avg_profit_impact_pct": 7.4762121514700555,
+ "profit_stability_pct": 100.0,
+ "confidence": 79.77505295007565,
  "coverage_pct": 67.53246753246754,
  "best_model": "Gradient Boosting",
- "rows_removed": 179,
- "raw_corr": 0.011106149735958944,
- "rate": 0.00014841406122619271
+ "rows_removed": 180,
+ "neg_removed": 3,
+ "corr_distance": 0.0025024489878657462,
+ "rate": 0.00014832086632730418,
+ "actionable_routes": 54,
+ "actionable_orders": 5203,
+ "reliable_routes": 104,
+ "total_routes": 154,
+ "mean_lead_time": 3.9604553624925103
 }

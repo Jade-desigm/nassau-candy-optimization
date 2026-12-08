@@ -6,12 +6,12 @@ def load():
 S,M=load()
 S=S.rename(columns={'Factory':'Current Factory','Factory_sim':'Alternative Factory','orders':'Orders'})
 def risk(r):
-    if r['profit_chg_pct']<-10 or r['lt_red_pct']<0: return 'High'
-    if r['profit_chg_pct']<-3 or r['lt_red_pct']<10: return 'Medium'
-    return 'Low'
+    if r['lt_red_pct']<0 or r['profit_chg_pct']<-3: return 'High'
+    if r['profit_chg_pct']>=3: return 'Low'
+    return 'Medium'
 ACT={'Low':'Reassign now','Medium':'Pilot on a share of orders and monitor','High':'Do not reassign; keep current factory'}
 st.title("Nassau Candy Distributor – Factory Reallocation & Shipping Optimization")
-st.caption("Lead times are model estimates built from distance and ship-mode speed (raw order/ship dates carried no usable signal). Profit impact uses an assumed shipping-cost rate.")
+st.caption("Lead time = Ship Date − Order Date after removing the fixed date shift in the raw file. Profit impact uses an assumed shipping-cost rate (the data has no shipping cost), so treat it as indicative.")
 with st.sidebar:
     st.header("Controls")
     prods=sorted(S['Product Name'].unique()); prod=st.selectbox("Product",["All"]+prods)
@@ -29,22 +29,27 @@ keys=['Product Name','Region','Ship Mode']
 best=D.sort_values('Score',ascending=False).groupby(keys).head(1)
 best=best.assign(Reliable=best['Orders']>=min_orders)
 rel=best[best.Reliable]
-imp=rel[rel['lt_red_pct']>0]   # reliable routes where an alternative factory really cuts lead time
+imp=rel[rel['Risk']=='Low']   # reliable routes where moving the product saves cost with no lead-time penalty
 t1,t2,t3,t4=st.tabs(["Recommendation Dashboard","Factory Optimization Simulator","What-If Analysis","Risk & Impact Panel"])
 with t1:
     c=st.columns(4)
     lt=(imp['lt_red_pct']*imp['Orders']).sum()/imp['Orders'].sum() if len(imp) else 0
-    c[0].metric("Lead Time Reduction %",f"{lt:.1f}%",f"{int(imp['Orders'].sum()):,} orders")
-    c[1].metric("Profit Impact Stability",f"{(imp['profit_chg_pct']>-3).mean()*100 if len(imp) else 0:.0f}%",f"{int((imp['profit_chg_pct']>-3).sum())} of {len(imp)} routes")
+    pi=(imp['profit_chg_pct']*imp['Orders']).sum()/imp['Orders'].sum() if len(imp) else 0
+    c[0].metric("Lead Time Reduction %",f"{lt:.1f}%",f"lead time unchanged on {int(imp['Orders'].sum()):,} orders",delta_color="off")
+    c[1].metric("Profit Impact Stability",f"{(imp['profit_chg_pct']>=0).mean()*100 if len(imp) else 0:.0f}%",f"{int((imp['profit_chg_pct']>=0).sum())} of {len(imp)} routes; avg {pi:+.1f}% profit")
     conf=json.load(open('kpis.json'))['confidence']
-    c[2].metric("Scenario Confidence Score",f"{conf:.0f}%","best model MAE 0.48 days")
+    c[2].metric("Scenario Confidence Score",f"{conf:.0f}%",f"best model MAE {M['MAE'].min():.2f} days")
     c[3].metric("Recommendation Coverage",f"{len(rel)/max(len(best),1)*100:.0f}%",f"{len(rel)} of {len(best)} combinations")
+    st.info("Lead time is set by the ship mode, not by which factory ships the order. Moving a product leaves lead time unchanged, so the gain from reassignment is lower shipping distance and cost.")
     st.subheader("Top recommendations")
     cols=['Product Name','Region','Ship Mode','Current Factory','Alternative Factory','Orders','lt_red_pct','profit_chg_pct','Score','Risk','Action']
     top=imp.sort_values('Score',ascending=False)[cols].rename(columns={'lt_red_pct':'Lead time cut %','profit_chg_pct':'Profit change %','Alternative Factory':'To Factory','Current Factory':'From Factory'}).round(1)
     st.dataframe(top.head(15),width='stretch',hide_index=True)
     st.download_button("Download all recommendations (CSV)",top.to_csv(index=False),"recommendations.csv")
     st.subheader("Model comparison"); st.dataframe(M,hide_index=True)
+    try:
+        FI=pd.read_csv("feature_importance.csv",index_col=0)["importance"].sort_values(ascending=False); st.subheader("What drives lead time? (Random Forest importance)"); st.bar_chart(FI)
+    except Exception: pass
 with t2:
     st.subheader("Simulate moving a product to another factory")
     p=st.selectbox("Product to simulate",prods,key='sp')
@@ -70,4 +75,4 @@ with t4:
     cnt['Share of combinations %']=(cnt['Combinations']/cnt['Combinations'].sum()*100).round(1)
     cnt['Action']=cnt['Risk'].map({**ACT,'Insufficient data':'Collect more orders before deciding'})
     st.dataframe(cnt,hide_index=True,width='stretch'); st.bar_chart(cnt.set_index('Risk')['Combinations'])
-    st.caption("High: profit falls >10% or lead time worsens. Medium: profit falls 3–10% or lead time gain <10%. Low: otherwise.")
+    st.caption("High: profit falls >10% or lead time worsens. Medium: profit falls 3–10% or lead time gain <10%. Low: profit gain of 3% or more with no lead-time penalty. Medium: change under 3%. High: profit loss over 3% or slower lead time.")
